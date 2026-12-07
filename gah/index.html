@@ -92,7 +92,8 @@ nav{background:var(--navy);position:sticky;top:0;z-index:100;}
 footer{background:#051428;padding:12px 24px;}
 .ft-i{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;}
 .ft-t{font-size:10px;color:rgba(255,255,255,.3);}
-.lp-g{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:12px;}
+.lp-g{display:grid;grid-template-columns:1.6fr 1fr 1.05fr 1fr;gap:12px;}
+@media(max-width:1200px){.lp-g{grid-template-columns:1fr 1fr;}}
 .lpc{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;}
 .lp-hd{font-size:11px;font-weight:500;color:var(--text);margin-bottom:12px;}
 .lp-row{display:flex;gap:18px;margin-bottom:10px;}
@@ -114,100 +115,221 @@ footer{background:#051428;padding:12px 24px;}
 .yr-d{font-size:10px;font-weight:500;min-width:44px;text-align:right;}
 .yr-d.up{color:var(--pos);}.yr-d.dn{color:var(--neg);}
 .lp-note{font-size:9px;color:var(--text3);margin-top:10px;line-height:1.5;}
+/* ---- Executive band ---- */
+.ex-sec{background:#071c38;}
+.ex-i{max-width:1280px;margin:0 auto;padding:18px 24px;}
+.ex-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;}
+.ex-t{font-size:10px;font-weight:500;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.5px;}
+.ex-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.exc{background:rgba(255,255,255,.06);border:.5px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 16px;display:flex;gap:12px;}
+.exc-n{font-size:20px;font-weight:500;color:rgba(255,255,255,.22);line-height:1;flex-shrink:0;width:18px;}
+.exc-b{flex:1;min-width:0;}
+.exc-h{font-size:12px;font-weight:500;color:#fff;line-height:1.4;margin-bottom:7px;}
+.exc-m{font-size:21px;font-weight:500;color:#fff;line-height:1;margin-bottom:6px;}
+.exc-m.pos{color:#34d399;}.exc-m.neg{color:#fb7185;}
+.exc-d{font-size:10px;color:rgba(255,255,255,.52);line-height:1.65;}
+/* ---- Funnel ---- */
+.fn-sec{background:var(--card);border-bottom:1px solid var(--border);padding:18px 0;}
+.fn-i{max-width:1280px;margin:0 auto;padding:0 24px;}
+.fn-sum{font-size:10px;color:var(--text2);text-align:right;line-height:1.6;}
+.fn-sum b{color:var(--text);font-weight:500;}
+.fn-g{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start;}
+.fn-hdr,.fnr{display:grid;grid-template-columns:1.5fr .7fr .6fr .7fr .6fr .6fr .8fr;gap:6px;align-items:center;}
+.fn-hdr{font-size:8px;color:var(--text3);text-transform:uppercase;letter-spacing:.4px;padding-bottom:7px;border-bottom:1px solid var(--border);}
+.fn-hdr span:not(:first-child),.fnr span:not(:first-child){text-align:right;}
+.fnr{padding:9px 0;border-bottom:.5px solid var(--border);}
+.fnr:last-child{border-bottom:none;}
+.fnr-n{display:flex;flex-direction:column;}
+.fnr-t{font-size:11px;color:var(--text);font-weight:500;}
+.fnr-s{font-size:8px;color:var(--text3);margin-top:1px;}
+.fnr-c{font-size:13px;font-weight:500;color:var(--text);}
+.fnr-c.end{color:var(--pos);}
+.fnr-w{font-size:10px;}
+.fnr-r{font-size:11px;color:var(--text);font-weight:500;}
+.fnr-b{font-size:10px;color:var(--text3);}
+.fnr-d{font-size:10px;font-weight:500;}
+.fnr-g{font-size:10px;font-weight:500;color:var(--red);}
+.fnr-g.ok{color:var(--text3);font-weight:400;}
+.up{color:var(--pos);}.dn{color:var(--neg);}.nt{color:var(--text3);}
+.fn-bar{display:block;height:5px;background:#EEF1F5;border-radius:20px;overflow:hidden;margin-top:5px;max-width:190px;}
+.fn-bf{display:block;height:100%;border-radius:20px;background:var(--navy);}
+.fn-bf.leak{background:var(--red);}
+.fn-br{margin-top:12px;padding-top:11px;border-top:1px solid var(--border);}
+.fn-brt{font-size:8px;color:var(--text3);text-transform:uppercase;letter-spacing:.4px;margin-bottom:7px;}
+.fn-brr{display:flex;justify-content:space-between;align-items:baseline;font-size:10px;color:var(--text2);padding:4px 0;}
+.fn-brv{font-size:11px;color:var(--text);font-weight:500;}
+.fn-cbox{background:#FAFBFC;border:1px solid var(--border);border-radius:12px;padding:14px 16px;}
+.fn-ct{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;gap:10px;}
+.fn-cl{font-size:10px;font-weight:500;color:var(--text);}
+.fn-tog{display:flex;flex-wrap:wrap;gap:4px;}
+.ftog{background:var(--card);border:1px solid var(--border);border-radius:5px;padding:4px 8px;font-size:9px;cursor:pointer;color:var(--text2);font-family:inherit;}
+.ftog:hover{background:#F3F4F6;}.ftog.on{background:var(--navy);color:#fff;border-color:var(--navy);}
+.chart-wrap.fn{height:188px;}
+.fn-cs{font-size:9px;color:var(--text3);margin-top:8px;line-height:1.6;}
+@media(max-width:1040px){.fn-g{grid-template-columns:1fr;}}
 @media(max-width:900px){
-  .lp-g,.bk-i,.eff-g,.ins-g{grid-template-columns:1fr;}
+  .lp-g,.bk-i,.eff-g,.ins-g,.ex-g{grid-template-columns:1fr;}
   .ch-body{flex-wrap:wrap;}
   .ch-stat{flex:1 1 calc(50% - 7px);}
   .ch-chart{flex:1 1 100%;}
   .hero-i{flex-wrap:wrap;}
   .tc-hd{flex-wrap:wrap;gap:10px;}
+  .fn-hdr,.fnr{grid-template-columns:1.4fr .8fr .7fr .7fr;}
+  .fn-hdr span:nth-child(5),.fn-hdr span:nth-child(6),.fnr span:nth-child(5),.fnr span:nth-child(6){display:none;}
+  .fn-sum{text-align:left;margin-top:8px;}
+  .de-hd{flex-wrap:wrap;}
+}
+
+/* ---- Control bar ---- */
+.ctl{background:var(--card);border-bottom:1px solid var(--border);}
+.ctl-i{max-width:1280px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+.ctl-g{display:flex;flex-direction:column;gap:3px;}
+.ctl-l{font-size:8px;color:var(--text3);text-transform:uppercase;letter-spacing:.5px;font-weight:500;}
+.ctl-s{font-family:inherit;font-size:11px;color:var(--text);background:var(--bg);border:1px solid var(--border);
+  border-radius:6px;padding:6px 10px;cursor:pointer;min-width:200px;}
+.ctl-s:hover{background:#F3F4F6;}
+.ctl-s:focus{outline:2px solid var(--navy);outline-offset:1px;}
+.ctl-sp{flex:1;}
+.ctl-note{font-size:9px;color:var(--text3);line-height:1.6;max-width:430px;text-align:right;}
+/* ---- Bridge, scatter, seasonality ---- */
+.br-g{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.chart-wrap.br{height:210px;}
+.chart-wrap.se{height:250px;}
+@media(max-width:1040px){.br-g{grid-template-columns:1fr;}}
+@media(max-width:900px){
+  .ctl-i{gap:10px;}
+  .ctl-s{min-width:0;width:100%;}
+  .ctl-g{flex:1 1 100%;}
+  .ctl-note{text-align:left;max-width:none;}
 }
 </style>
 </head>
 <body>
+<nav><div class="ni"><span class="n-t">Get A Handicap &#8212; Digital Performance</span><span class="n-b" id="wk-badge">&mdash;</span></div></nav>
 
-<nav><div class="ni"><span class="n-t">Get A Handicap &#8212; Digital Performance</span><span class="n-b" id="wk-badge">Week 30 &middot; Jul 27&#8211;Aug 02, 2026</span></div></nav>
-
-<section class="ch-sec"><div class="ch-i">
-  <div class="ch-top"><div class="ch-t">30-Week Conversion History</div><div class="ch-wk" id="ch-wk-lbl">FY2026 &middot; Wks 1&#8211;30</div></div>
-  <div class="ch-body">
-    <div class="ch-stat"><div class="ch-sl">This week</div><div class="ch-sv" id="ch-conv">27.8%</div><div class="ch-ss">start &#8594; payment</div></div>
-    <div class="ch-stat"><div class="ch-sl">Detour rate</div><div class="ch-sv" id="ch-det">12.3%</div><div class="ch-ss">club selection step</div></div>
-    <div class="ch-stat"><div class="ch-sl">Season peak</div><div class="ch-sv" id="ch-peak">30.2%</div><div class="ch-ss" id="ch-peak-wk">Week 27</div></div>
-    <div class="ch-stat"><div class="ch-sl">27% baseline</div><div class="ch-sv">27.0%</div><div class="ch-ss">normal range</div></div>
-    <div class="ch-chart">
-      <div class="ch-cl">Conversion rate &#8212; dashed line = 27% baseline</div>
-      <svg id="cv-spark" width="100%" height="64" viewBox="0 0 700 64" preserveAspectRatio="none" style="display:block;overflow:visible" role="img" aria-label="30-week conversion sparkline"></svg>
-    </div>
+<section class="ctl"><div class="ctl-i">
+  <div class="ctl-g">
+    <label class="ctl-l" for="sel-wk">Week</label>
+    <select class="ctl-s" id="sel-wk" onchange="setWk(this.value)"></select>
   </div>
+  <div class="ctl-g">
+    <label class="ctl-l" for="sel-cmp">Compare against</label>
+    <select class="ctl-s" id="sel-cmp" onchange="setCmp(this.value)">
+      <option value="prev">Prior week</option>
+      <option value="yoy">Same week, last year</option>
+      <option value="avg4">Trailing 4-week average</option>
+      <option value="avg13">Trailing 13-week average</option>
+      <option value="fy">Year-to-date average</option>
+    </select>
+  </div>
+  <div class="ctl-sp"></div>
+  <div class="ctl-note" id="ctl-note"></div>
+</div></section>
+
+<section class="ex-sec"><div class="ex-i">
+  <div class="ex-top"><div class="ex-t">Top 3 &#8212; What Matters This Week</div><div class="ch-wk" id="ex-wk">&mdash;</div></div>
+  <div class="ex-g" id="ex-cards"></div>
 </div></section>
 
 <section class="hero"><div class="hero-i">
-  <div class="kpi f"><div class="kv" id="h-usga">229k</div><div class="kl">usga.org visits</div><div class="kd dn" id="h-usga-d">&#9660; -19% vs prior week</div></div>
-  <div class="kpi"><div class="kv" id="h-gah">91.7k</div><div class="kl">GAH site visits</div><div class="kd up" id="h-gah-d">&#9650; +11%</div></div>
-  <div class="kpi l"><div class="kv r" id="h-conv">27.8%</div><div class="kl">sign-up conversion</div><div class="kd nt" id="h-conv-d">&#8596; on 27% baseline</div></div>
-  <div class="h-ins"><div class="h-box"><div class="h-ht">This week</div><div class="h-hb" id="h-insight">Loading&hellip;</div></div></div>
+  <div class="kpi f"><div class="kv" id="h-usga">&mdash;</div><div class="kl">usga.org visits</div><div class="kd" id="h-usga-d"></div></div>
+  <div class="kpi"><div class="kv" id="h-gah">&mdash;</div><div class="kl">GAH site visits</div><div class="kd" id="h-gah-d"></div></div>
+  <div class="kpi"><div class="kv" id="h-s6">&mdash;</div><div class="kl">sign-ups completed</div><div class="kd" id="h-s6-d"></div></div>
+  <div class="kpi l"><div class="kv r" id="h-conv">&mdash;</div><div class="kl">sign-up conversion</div><div class="kd" id="h-conv-d"></div></div>
+  <div class="h-ins"><div class="h-box"><div class="h-ht" id="h-ht">This week</div><div class="h-hb" id="h-insight">Loading&hellip;</div></div></div>
 </div></section>
 
-<section class="bkdn"><div class="bk-i">
-  <div class="bc">
-    <div class="bc-hd">UTM-driven traffic</div>
-    <div class="bc-v" id="b-utm">65.3k</div>
-    <div class="bc-s" id="b-utm-pct">71.2% of GAH visits this week</div>
-    <div class="bc-d up" id="b-utm-d">&#9650; +28% vs prior week</div>
+<section class="fn-sec"><div class="fn-i">
+  <div class="de-hd">
+    <div><div class="de-t">Sign-up Journey &#8212; Full Funnel</div><div class="de-s">Every tracked step, measured against its year-to-date average</div></div>
+    <div class="fn-sum" id="fn-sum"></div>
   </div>
-  <div class="bc">
-    <div class="bc-hd">Sign-up journey</div>
-    <div class="fr"><span class="fl">1. Clicked Get Started</span><span class="fv" id="b-s1">20,244</span></div>
-    <div class="fa" id="b-e1">&#8595; 51.7% continued</div>
-    <div class="fr"><span class="fl">2. Became a member</span><span class="fv" id="b-s2">10,476</span></div>
-    <div class="fa">&#8595; through profile steps</div>
-    <div class="fr"><span class="fl">3. Completed payment</span><span class="fv" style="color:var(--pos)" id="b-s6">5,631</span></div>
-    <div class="det"><span class="det-l">Optional club selection (detour)</span><span class="det-v" id="b-det">12.3%</span></div>
+  <div class="fn-g">
+    <div>
+      <div class="fn-hdr"><span>Step</span><span>Reached</span><span>Chg</span><span>Step rate</span><span>YTD avg</span><span>vs avg</span><span>Recoverable</span></div>
+      <div id="fn-rows"></div>
+      <div class="fn-br">
+        <div class="fn-brt">Optional branches &#8212; not required to complete sign-up</div>
+        <div id="fn-branches"></div>
+      </div>
+    </div>
+    <div class="fn-cbox">
+      <div class="fn-ct"><span class="fn-cl">Step rate over time</span><div class="fn-tog" id="fn-tog"></div></div>
+      <div class="chart-wrap fn"><canvas id="fn-chart" role="img" aria-label="Step completion rate over time against its year-to-date average"></canvas></div>
+      <div class="fn-cs" id="fn-cs"></div>
+    </div>
   </div>
-  <div class="bc">
-    <div class="bc-hd" id="fy-label">FY 2026 &middot; Wks 1&#8211;30</div>
-    <div class="yrow"><span class="yl">usga.org visits</span><span class="yv" id="fy-usga">7.14M</span></div>
-    <div class="yrow"><span class="yl">GAH visits</span><span class="yv" id="fy-gah">2.59M</span><span class="ys" id="fy-gah-pct">36.2% of usga.org</span></div>
-    <div class="yrow"><span class="yl">UTM-driven visits</span><span class="yv" id="fy-utm">1.64M</span><span class="ys" id="fy-utm-pct">63.3% of GAH (FY avg)</span></div>
-    <div class="yrow"><span class="yl">Sign-ups completed</span><span class="yv" id="fy-s6">157,278</span><span class="ys" id="fy-of">of 566,173 who started</span></div>
+  <div class="lp-note" id="fn-note"></div>
+</div></section>
+
+<section class="de-sec"><div class="de-i">
+  <div class="de-hd">
+    <div><div class="de-t">Why Sign-ups Moved</div><div class="de-s">Splitting the change into traffic, entry rate and funnel completion</div></div>
+    <div class="fn-sum" id="br-sum"></div>
+  </div>
+  <div class="br-g">
+    <div class="lpc">
+      <div class="lp-hd" id="br-hd">Contribution to the change in completed sign-ups</div>
+      <div class="chart-wrap br"><canvas id="br-chart" role="img" aria-label="Waterfall showing what drove the change in completed sign-ups"></canvas></div>
+      <div class="lp-note" id="br-note"></div>
+    </div>
+    <div class="lpc">
+      <div class="fn-ct"><span class="lp-hd" style="margin:0">Does more traffic mean worse conversion?</span><div class="fn-tog" id="sc-tog"></div></div>
+      <div class="chart-wrap br"><canvas id="sc-chart" role="img" aria-label="Scatter of weekly GAH visits against conversion rate"></canvas></div>
+      <div class="lp-note" id="sc-note"></div>
+    </div>
   </div>
 </div></section>
 
 <section class="tc-sec"><div class="tc-i">
   <div class="tc-hd">
-    <div><div class="tc-t">Visits &#8212; usga.org vs getahandicap.usga.org</div><div class="tc-s">Weeks <span id="tc-wk-s">9</span>&#8211;<span id="tc-wk">38</span> &middot; FY2026 &middot; <b>Current week highlighted</b></div></div>
-    <div class="tog-row">
-      <span class="tog-lbl">Metric</span>
-      <button class="tog on" onclick="sM('v',this)">Visits</button>
-      <button class="tog" onclick="sM('pv',this)">Page Views</button>
-      <button class="tog" onclick="sM('uv',this)">Unique Visitors</button>
+    <div><div class="tc-t">Visits &#8212; usga.org vs getahandicap.usga.org</div><div class="tc-s" id="tc-sub"></div></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <div class="tog-row"><span class="tog-lbl">Metric</span>
+        <button class="tog on" onclick="setMetric('v',this)">Visits</button>
+        <button class="tog" onclick="setMetric('pv',this)">Page Views</button>
+        <button class="tog" onclick="setMetric('uv',this)">Unique Visitors</button></div>
+      <div class="tog-row"><span class="tog-lbl">View</span>
+        <button class="tog on" onclick="setGran('w',this)">Weekly</button>
+        <button class="tog" onclick="setGran('m',this)">Monthly</button></div>
+      <div class="tog-row" id="rng-row"><span class="tog-lbl">Range</span>
+        <button class="tog" onclick="setRange(13,this)">13w</button>
+        <button class="tog" onclick="setRange(26,this)">26w</button>
+        <button class="tog on" onclick="setRange(52,this)">52w</button>
+        <button class="tog" onclick="setRange(0,this)">All</button></div>
     </div>
   </div>
   <div class="tc-leg">
-    <span class="tc-li"><span class="tc-ld" style="background:var(--navy)"></span>usga.org</span>
-    <span class="tc-li"><span class="tc-ld" style="background:#1a7abf"></span>getahandicap.usga.org</span>
-    <span class="tc-li"><span class="tc-ld" style="background:transparent;border-top:2px dashed #6b8e23;width:16px"></span>GAH UTM</span>
+    <div class="tc-li"><div class="tc-ld" style="background:#00285C"></div>usga.org</div>
+    <div class="tc-li"><div class="tc-ld" style="background:#4A9FD8"></div>getahandicap.usga.org</div>
+    <div class="tc-li"><div class="tc-ld" style="background:#8A9A3B"></div>GAH UTM</div>
   </div>
-  <div class="chart-wrap"><canvas id="tc-chart" role="img" aria-label="Multi-line traffic chart over 30 weeks"></canvas></div>
+  <div class="chart-wrap"><canvas id="tchart" role="img" aria-label="Visits trend"></canvas></div>
+  <div class="lp-note" id="tc-note" style="padding-bottom:14px"></div>
 </div></section>
 
 <section class="de-sec"><div class="de-i">
-  <div class="de-hd"><div class="de-t">Decision Efficiency</div><div class="de-s">Step-by-step conversion once a user reaches that step</div></div>
-  <div class="eff-g">
-    <div class="effc"><div class="eff-step">Get Started &#8594; Become Member</div><div class="eff-v" id="de-e1">51.7%</div><div class="eff-sub" id="de-e1-ctx"></div></div>
-    <div class="effc"><div class="eff-step">Profile Lookup &#8594; Verify</div><div class="eff-v" id="de-e2">59.2%</div><div class="eff-sub" id="de-e2-ctx"></div></div>
-    <div class="effc good"><div class="eff-step">Address &#8594; Payment</div><div class="eff-v g" id="de-e3">76.3%</div><div class="eff-sub" id="de-e3-ctx"></div></div>
+  <div class="de-hd">
+    <div><div class="de-t">Seasonality &#8212; Three Years of GAH Visits</div><div class="de-s">Where this month sits against the same month in prior years</div></div>
+    <div class="fn-sum" id="se-sum"></div>
   </div>
+  <div class="lpc">
+    <div class="chart-wrap se"><canvas id="se-chart" role="img" aria-label="Monthly GAH visits by calendar month, 2024 through 2026"></canvas></div>
+    <div class="lp-note" id="se-note"></div>
+  </div>
+</div></section>
+
+<section class="de-sec"><div class="de-i">
+  <div class="de-hd"><div class="de-t">Trend Context</div><div class="de-s">Week over week, month over month, and against the year</div></div>
   <div class="ins-g">
-    <div class="ins"><div class="ins-tag"><span class="ins-arr">&#9660;</span> WoW &#8212; vs prior week</div><div class="ins-h" id="wow-h"></div><div class="ins-sep"></div><div class="ins-b" id="wow-b"></div></div>
-    <div class="ins"><div class="ins-tag"><span class="ins-arr">&#8596;</span> MoM &#8212; Nov vs Oct</div><div class="ins-h" id="mom-h"></div><div class="ins-sep"></div><div class="ins-b" id="mom-b"></div></div>
-    <div class="ins"><div class="ins-tag"><span class="ins-arr">&#9660;</span> FY2026 Year-to-Date</div><div class="ins-h" id="fy-h"></div><div class="ins-sep"></div><div class="ins-b" id="fy-b"></div></div>
+    <div class="ins"><div class="ins-tag"><span class="ins-arr">&#9670;</span> <span id="wow-tag">Selected comparison</span></div><div class="ins-h" id="wow-h"></div><div class="ins-sep"></div><div class="ins-b" id="wow-b"></div></div>
+    <div class="ins"><div class="ins-tag"><span class="ins-arr">&#9670;</span> <span id="mom-tag">Month over month</span></div><div class="ins-h" id="mom-h"></div><div class="ins-sep"></div><div class="ins-b" id="mom-b"></div></div>
+    <div class="ins"><div class="ins-tag"><span class="ins-arr">&#9670;</span> <span id="fy-tag">Year to date</span></div><div class="ins-h" id="fy-h"></div><div class="ins-sep"></div><div class="ins-b" id="fy-b"></div></div>
   </div>
 </div></section>
 
 <section class="de-sec"><div class="de-i">
-  <div class="de-hd"><div class="de-t">Landing Pages, Audience Mix &amp; Year over Year</div><div class="de-s">Signals tracked in the weekly workbook</div></div>
+  <div class="de-hd"><div class="de-t">Traffic Sources, Audience Mix &amp; Year over Year</div><div class="de-s">Signals tracked in the weekly workbook</div></div>
   <div class="lp-g">
     <div class="lpc">
       <div class="lp-hd">Landing page test &#8212; Page A vs Page B</div>
@@ -216,7 +338,7 @@ footer{background:#051428;padding:12px 24px;}
         <div class="lp-st"><div class="lp-sl">Page B &#183; gahB</div><div class="lp-sv" id="lp-b">&mdash;</div><div class="lp-sd" id="lp-b-d"></div></div>
         <div class="lp-st"><div class="lp-sl">Combined share</div><div class="lp-sv" id="lp-share">&mdash;</div><div class="lp-sd nt">of GAH UTM visits</div></div>
       </div>
-      <div class="chart-wrap sm"><canvas id="lp-chart" role="img" aria-label="Page A versus Page B visits over 30 weeks"></canvas></div>
+      <div class="chart-wrap sm"><canvas id="lp-chart" role="img" aria-label="Page A versus Page B visits"></canvas></div>
       <div class="lp-note" id="lp-note"></div>
     </div>
     <div class="lpc">
@@ -224,269 +346,748 @@ footer{background:#051428;padding:12px 24px;}
       <div class="mx-v" id="mx-pct">&mdash;</div>
       <div class="mx-l">returning-member share<br><span style="color:var(--text3)">Manage Membership logins as % of GAH visits</span></div>
       <div class="mx-sep"></div>
-      <div class="mx-r"><span>This week</span><span class="mx-rv" id="mx-now">&mdash;</span></div>
+      <div class="mx-r"><span>Selected week</span><span class="mx-rv" id="mx-now">&mdash;</span></div>
       <div class="mx-r"><span>Prior week</span><span class="mx-rv" id="mx-prev">&mdash;</span></div>
-      <div class="mx-r"><span>Campaign-peak low</span><span class="mx-rv" id="mx-low">&mdash;</span></div>
+      <div class="mx-r"><span>Lowest on record</span><span class="mx-rv" id="mx-low">&mdash;</span></div>
       <div class="lp-note" id="mx-note"></div>
     </div>
     <div class="lpc">
-      <div class="lp-hd">vs same week, 2025</div>
+      <div class="lp-hd" id="yoy-hd">vs same week, last year</div>
       <div id="yoy-rows"></div>
       <div class="mx-sep"></div>
+      <div class="mx-r"><span>UTM-driven visits</span><span class="mx-rv" id="b-utm">&mdash;</span></div>
       <div class="mx-r"><span>usga.org UTM visits</span><span class="mx-rv" id="uu-now">&mdash;</span></div>
       <div class="lp-note" id="yoy-note"></div>
+    </div>
+    <div class="lpc">
+      <div class="lp-hd" id="fy-label">Year to date</div>
+      <div class="yrow"><span class="yl">usga.org visits</span><span class="yv" id="fy-usga">&mdash;</span></div>
+      <div class="yrow"><span class="yl">GAH visits</span><span class="yv" id="fy-gah">&mdash;</span><span class="ys" id="fy-gah-pct"></span></div>
+      <div class="yrow"><span class="yl">UTM-driven visits</span><span class="yv" id="fy-utm">&mdash;</span><span class="ys" id="fy-utm-pct"></span></div>
+      <div class="yrow"><span class="yl">Sign-ups completed</span><span class="yv" id="fy-s6">&mdash;</span><span class="ys" id="fy-of"></span></div>
     </div>
   </div>
 </div></section>
 
-<footer><div class="ft-i"><span class="ft-t">Get A Handicap &#8212; USGA Digital Analytics &middot; Data through <span id="ft-wk">Week 30, Jul 27&#8211;Aug 02, 2026</span></span><span class="ft-t">Updated weekly</span></div></footer>
+<footer><div class="ft-i"><span class="ft-t">Get A Handicap &#8212; USGA Digital Analytics &middot; Data through <span id="ft-wk">&mdash;</span></span><span class="ft-t">Updated weekly</span></div></footer>
 
 <script>
+/* Weekly series — the single source this dashboard derives everything from.
+   To update: append one row. Fields, in order:
+     0 wk  1 dateLabel  2 month  3 usgaVis 4 usgaPv 5 usgaUv 6 usgaUtm
+     7 gahVis 8 gahPv 9 gahUv 10 gahUtm 11 gahUtmPv 12 gahUtmUv
+     13 pageA 14 pageB 15 mmLogin
+     16 s1 17 s2 18 s3 19 s4a 20 s4b 21 s4 22 s5 23 s6
+   month = the calendar month holding the week's 4th day, so a week that
+   straddles month end is counted where most of its days fall.
+   mmLogin for Wk48 2026 is the corrected figure (1,298). The first export of
+   that week reported 4,887, a 369% jump in a week GAH visits fell 23%; it was
+   withheld until the source was fixed. */
+var W26=[
+[1,"Jan 05 - Jan 11",1,123604,184487,108887,50362,65557,76698,62103,50362,52416,49699,0,0,3121,10054,6868,7710,5276,331,3637,3565,2592],
+[2,"Jan 12 - Jan 18",1,125067,185955,109881,38322,51602,60918,48887,38322,40052,37961,0,0,2804,8584,6358,3130,4519,292,3130,3036,2261],
+[3,"Jan 19 - Jan 25",1,120872,215901,106128,37723,49847,58421,47479,37723,39467,37397,0,0,2465,7619,5011,5645,4135,302,2678,2617,1941],
+[4,"Jan 26 - Feb 01",1,132767,204686,111756,37935,49776,58782,47427,37935,39567,37635,0,0,2880,7966,5549,6162,4337,406,3019,2908,2200],
+[5,"Feb 02 - Feb 08",2,130622,196435,113259,34893,48727,58412,46015,34893,36324,34645,0,0,3424,9005,6213,6926,4824,355,3381,3215,2388],
+[6,"Feb 09 - Feb 15",2,134401,216371,112695,36079,51147,62075,48114,36079,35357,35756,0,0,3413,10207,7044,7660,6553,394,4232,3577,2658],
+[7,"Feb 16 - Feb 22",2,194400,361903,154698,45495,61358,73893,57924,45495,47705,45237,0,0,3530,10798,7461,7788,8438,428,5810,3818,2859],
+[8,"Feb 23 - Mar 01",2,197035,316707,168695,55115,72260,86221,68803,55115,57945,54885,0,0,3811,11827,8041,8446,8740,478,6222,4142,3178],
+[9,"Mar 02 - Mar 08",3,201766,337756,170288,46827,67906,84508,63643,46827,49593,46564,0,0,5053,14242,9871,10445,10166,621,7513,5019,3840],
+[10,"Mar 09 - Mar 15",3,216634,382451,177990,45489,66862,83952,62420,45489,48369,45196,0,0,4612,15222,10702,11379,9469,640,7801,5280,4125],
+[11,"Mar 16 - Mar 22",3,204776,373014,166592,37380,60235,78464,55499,37380,39965,37080,0,0,4853,16691,11808,12659,9947,711,8355,5870,4498],
+[12,"Mar 23 - Mar 29",3,159053,293049,127879,4146,27191,43603,22371,4146,4828,3896,0,0,4924,16880,11918,12911,10139,709,8474,5760,4573],
+[13,"Mar 30 - Apr 05",4,206512,354619,171288,18772,60066,86340,52651,18772,20006,18200,0,0,7140,26945,14484,15762,9638,970,10165,9262,6587],
+[14,"Apr 06 - Apr 12",4,276398,427803,239700,52619,116574,141352,108092,52619,54696,51446,0,0,6607,26791,14426,14731,8174,943,10478,9806,7343],
+[15,"Apr 13 - Apr 19",4,273184,465391,232506,50917,101479,125828,92807,50917,52653,49951,0,0,6650,26649,15079,15760,8608,884,11141,10282,7836],
+[16,"Apr 20 - Apr 26",4,264883,449168,218442,57830,93320,114463,85081,57830,63171,55406,0,0,6776,23111,13282,14160,7607,738,9557,9015,6933],
+[17,"Apr 27 - May 03",4,278610,463116,228810,66407,100374,123181,91356,66407,73050,62812,0,0,9699,24466,13116,13600,7709,728,9547,8950,6968],
+[18,"May 04 - May 10",5,281184,416857,239489,92614,117213,138846,108638,92614,101211,88645,0,0,7629,23005,12738,13409,6857,887,9562,8594,6467],
+[19,"May 11 - May 17",5,289216,420784,246606,104576,117722,139482,108672,85360,93172,81266,0,0,7361,24101,13320,14807,7452,986,9858,8995,6879],
+[20,"May 18 - May 24",5,284040,412321,241048,100797,110226,131001,102144,72111,76479,70460,17101,4586,7179,22357,12592,13059,7261,902,9303,8571,6516],
+[21,"May 25 - May 31",5,323616,654344,284357,138875,137394,161241,128011,86194,91581,84342,18622,15478,8430,24350,13503,14352,8015,1143,10155,9266,7149],
+[22,"Jun 01 - Jun 07",6,389149,847480,330153,150826,151911,176159,142090,102580,109106,99983,18540,12378,7765,24760,13966,14733,8177,976,10340,9458,7302],
+[23,"Jun 08 - Jun 14",6,346667,767568,293746,117050,140102,161723,131194,90128,95076,88112,11404,16462,6661,21829,12007,12635,6867,849,9163,8321,6361],
+[24,"Jun 15 - Jun 21",6,501865,1011413,395211,100910,135554,161290,123266,64765,68642,63058,29120,11094,7869,35017,16872,17233,8016,926,12342,11246,8272],
+[25,"Jun 22 - Jun 28",6,251451,596986,216938,69985,98357,118886,89318,62053,66882,59904,10433,18141,6902,23376,12822,13545,7128,837,9536,8678,6550],
+[26,"Jun 29 - Jul 05",7,234766,531253,196573,62181,83210,100400,76121,55069,59354,53338,2878,14759,5900,19905,10945,11398,6531,737,8334,7655,5829],
+[27,"Jul 06 - Jul 12",7,216348,511851,185025,56255,77846,96147,70916,49651,54091,47927,3,15293,6112,20001,11372,13095,6412,715,8605,7869,6036],
+[28,"Jul 13 - Jul 19",7,266937,610311,223168,53440,98947,117415,89296,44508,48722,41656,1,14812,6224,19963,10634,11034,6289,670,8056,7498,5620],
+[29,"Jul 20 - Jul 26",7,283425,601338,221248,63456,82794,101273,75543,51191,56096,49428,1,15492,6076,20208,10973,11513,6453,768,8349,7719,5886],
+[30,"Jul 27 - Aug 02",7,229312,538972,197535,73295,91739,111511,84778,65279,72264,63183,1,14083,6022,20244,10476,10688,6324,776,8042,7376,5631],
+[31,"Aug 03 - Aug 09",8,269263,591828,209211,73605,93838,113559,87112,67735,75158,65670,1,13590,5892,19218,10395,10644,6343,698,8085,7542,5770],
+[32,"Aug 10 - Aug 16",8,341274,653580,231454,67874,84659,101690,78691,61496,67819,59673,3,13131,5196,16414,8925,9065,5297,668,7182,6554,5036],
+[33,"Aug 17 - Aug 23",8,229140,499813,192064,65280,81448,97835,75689,60011,66184,58178,3,12344,5001,16112,8237,8378,5019,563,6617,6122,4661],
+[34,"Aug 24 - Aug 30",8,219772,472672,185960,60743,75904,91063,70659,55685,61381,53988,3,11348,4534,14289,7691,7876,4412,532,6158,5595,4281],
+[35,"Aug 31 - Sep 06",9,227713,470974,186256,53748,69301,84089,64335,49629,54633,48192,5,11376,4463,13798,7450,7814,4446,494,5686,5176,4055],
+[36,"Sep 07 - Sep 13",9,181324,393898,159262,51819,64614,76896,60261,47513,51674,46241,8,9234,3802,12008,6279,6565,3567,454,4958,4547,3394],
+[37,"Sep 14 - Sep 20",9,176485,382889,155699,49294,62174,74184,57768,44918,48909,43616,0,8080,3906,12321,6610,6973,3999,382,4934,4616,3559],
+[38,"Sep 21 - Sep 27",9,184651,368941,157963,44568,53917,63674,50623,41455,45184,40376,0,7537,3116,8842,4616,4823,2658,300,3567,3315,2466],
+[39,"Sep 28 - Oct 04",10,196695,422964,161269,49582,58076,65780,55047,46231,48735,45298,3414,7892,2215,9019,4716,4853,2971,296,3558,3208,2509],
+[40,"Oct 05 - Oct 11",10,185746,406722,168627,66272,71282,77748,68509,60568,62948,59539,7040,7420,1312,7933,4148,4185,2428,298,3153,2910,2142],
+[41,"Oct 12 - Oct 18",10,188650,409811,171322,61051,67825,74290,65210,57452,59944,56415,7230,6831,1279,7975,4170,4179,2505,265,3050,2790,2075],
+[42,"Oct 19 - Oct 25",10,149996,318786,135344,35351,42544,48023,40229,32013,33662,31234,4239,6407,1279,7880,4014,3881,2265,272,2989,2728,1970],
+[43,"Oct 26 - Nov 01",10,125643,264021,110248,15050,21644,26949,19148,11454,12778,10609,1573,6289,1317,9225,4502,4379,2438,297,3311,3013,2109],
+[44,"Nov 02 - Nov 08",11,162613,371280,145134,17384,24615,30226,22110,14057,15483,13201,1945,6403,1273,8872,4146,4345,2294,294,2993,2649,1867],
+[45,"Nov 09 - Nov 15",11,138828,279258,123783,18892,23629,28907,21284,14464,16114,13533,1897,5570,1144,8049,3745,3614,2048,269,2729,2486,1790],
+[46,"Nov 16 - Nov 22",11,136863,287582,123527,27866,31515,37148,29405,23921,26321,23058,3839,4648,1056,6763,3220,3343,1931,249,2325,2132,1447],
+[47,"Nov 23 - Nov 29",11,125875,260783,115723,29608,33515,39409,31719,25960,28999,25113,4310,4330,1042,6040,2912,2913,1583,195,2132,1941,1337],
+[48,"Nov 30 - Dec 06",12,134196,269763,119996,22257,25760,30784,23840,17993,19773,17172,2793,4490,1298,7059,3378,3260,1691,251,2233,2061,1420]
+];
+var W25=[
+[41,"Oct 15 - Oct 19",10,75660,160850,66380,2854,11266,16310,9845,2854,3226,2740,0,0,1561,5645,3233,3322,2567,152,2294,2126,1584],
+[42,"Oct 20 - Oct 26",10,86605,158275,72705,3957,14445,21785,12245,3957,4512,3739,0,0,2731,7700,4563,4627,3408,226,2951,2788,2016],
+[43,"Oct 27 - Nov 02",10,111873,181291,98016,9425,18931,25185,17128,9425,10024,9204,0,0,1957,6593,3609,3614,2837,211,2489,2376,1755],
+[44,"Nov 03 - Nov 09",11,116769,180979,101969,13431,22989,29169,20996,13431,14048,13139,0,0,1893,6634,3841,3840,2848,234,2662,2522,1844],
+[45,"Nov 10 - Nov 16",11,121967,192999,106190,14029,23629,29508,21722,14029,14725,13749,0,0,1799,6569,3625,3570,2594,236,2534,2349,1719],
+[46,"Nov 17 - Nov 23",11,97972,154941,84684,10770,19651,24778,18015,10770,11262,10563,0,0,1662,5709,3199,3094,2489,179,2201,2101,1518],
+[47,"Nov 24 - Nov 30",11,109827,155831,98593,9166,17215,22109,15634,9166,9671,8968,0,0,1546,5246,3022,3023,2418,167,2075,2010,1423],
+[48,"Dec 01 - Dec 07",12,102423,159311,89300,8955,16891,21780,15468,8955,9468,8742,0,0,1658,5117,2960,2996,2453,247,1749,1695,1191],
+[49,"Dec 08 - Dec 14",12,76692,123442,66117,9468,17247,22398,15834,9468,9955,9253,0,0,1611,4895,2941,3048,2137,227,1639,1535,1150],
+[50,"Dec 15 - Dec 21",12,65515,103892,55927,9534,20811,27389,18802,9534,10018,9341,0,0,2006,6876,4135,4300,3069,233,2099,2039,1441],
+[51,"Dec 22 - Dec 28",12,58898,91942,51498,11281,20842,27597,18831,11281,11865,11036,0,0,1976,6890,4378,4647,3270,210,2402,2272,1632],
+[52,"Dec 29 - Jan 04 (2026)",1,67419,113874,57527,6167,20147,29375,17398,6167,6601,5996,0,0,2731,9922,6752,7493,4953,318,3591,3516,2573]
+];
+
+/* Monthly GAH visits + UTM visits from the workbook's monthly tab,
+   Jan 2024 - Jan 2026. Later 2026 months roll up from the weekly rows.
+   [year, month, gahVisits, utmVisits] */
+var MONH=[
+[2024,1,33722,21977],
+[2024,2,42306,25253],
+[2024,3,60472,40442],
+[2024,4,96518,71191],
+[2024,5,94632,69296],
+[2024,6,147373,89119],
+[2024,7,125763,77929],
+[2024,8,146604,79945],
+[2024,9,126875,61818],
+[2024,10,48179,32715],
+[2024,11,38750,28795],
+[2024,12,37688,27233],
+[2025,1,13183,8044],
+[2025,2,3570,2038],
+[2025,3,29128,16382],
+[2025,4,192079,35514],
+[2025,5,389338,173634],
+[2025,6,503695,207746],
+[2025,7,550342,315625],
+[2025,8,359054,195536],
+[2025,9,189865,96646],
+[2025,10,71807,19475],
+[2025,11,90874,51719],
+[2025,12,85417,43974],
+[2026,1,219407,159910]
+];
+
 /* ==========================================================
-   UPDATE EACH WEEK: CW, CW_LABEL, CW_FOOT, WC, WP, FY, MOM
-   Then append one value to each MDATA array and CV
+   UPDATING THIS DASHBOARD
+   Append one row to W26 (and to W25 when a year rolls over).
+   Nothing else is hand-maintained: every KPI, baseline, funnel
+   rate, chart series and narrative is derived from that array.
    ========================================================== */
-var MSTART=18,CW=47,CW_LABEL='Week 47 \u00b7 Nov 23\u2013Nov 29, 2026',CW_FOOT='Week 47, Nov 23\u2013Nov 29, 2026';
-var WC={vis:125875,pv:260783,uv:115723,gahVis:33515,gahPv:39409,gahUv:31719,gahUtm:25960,gahUtmPv:28999,gahUtmUv:25113,mm:2131,conv:0.2214,detour:0.1232,eff1:0.4821,eff2:0.5434,eff3:0.6888,s1:6040,s2:2912,s3:2913,s4a:1583,s5:1941,s6:1337};
-var WP={vis:136863,gahVis:31515,gahUtm:23921,conv:0.2140,eff1:0.4761,eff2:0.5776,eff3:0.6787};
-var FY={vis:10379091,pv:20206092,uv:8723437,gahVis:3547796,gahPv:4263955,gahUv:3288458,gahUtm:2352376,gahUtmPv:2523766,gahUtmUv:2289002,s1:750931,s2:425227,s3:444205,s4a:276265,s5:274692,s6:207746};
-var FYA={conv:0.277,eff1:0.566,eff2:0.622,eff3:0.756};
-var MOM={curLabel:'November',curEff1:0.472,prevLabel:'October',prevEff1:0.518};
-/* Historical series — append one value per week */
-var MDATA={
-  v:{
-    usga:[281184,289216,284040,323616,389149,346667,501865,251451,234766,216348,266937,283425,229312,269263,341274,229140,219772,227713,181324,176485,184651,196695,185746,188650,149996,125643,162613,138828,136863,125875],
-    gah:[117213,117722,110226,137394,151911,140102,135554,98357,83210,77846,98947,82794,91739,93838,84659,81448,75904,69301,64614,62174,53917,58076,71282,67825,42544,21644,24615,23629,31515,33515],
-    utm:[92614,85360,72111,86194,102580,90128,64765,62053,55069,49651,44508,51191,65279,67735,61496,60011,55685,49629,47513,44918,41455,46231,60568,57452,32013,11454,14057,14464,23921,25960]
-  },
-  pv:{
-    usga:[416857,420784,412321,654344,847480,767568,1011413,596986,531253,511851,610311,601338,538972,591828,653580,499813,472672,470974,393898,382889,368941,422964,406722,409811,318786,264021,371280,279258,287582,260783],
-    gah:[138846,139482,131001,161241,176159,161723,161290,118886,100400,96147,117415,101273,111511,113559,101690,97835,91063,84089,76896,74184,63674,65780,77748,74290,48023,26949,30226,28907,37148,39409],
-    utm:[101211,93172,76479,91581,109106,95076,68642,66882,59354,54091,48722,56096,72264,75158,67819,66184,61381,54633,51674,48909,45184,48735,62948,59944,33662,12778,15483,16114,26321,28999]
-  },
-  uv:{
-    usga:[239489,246606,241048,284357,330153,293746,395211,216938,196573,185025,223168,221248,197535,209211,231454,192064,185960,186256,159262,155699,157963,161269,168627,171322,135344,110248,145134,123783,123527,115723],
-    gah:[108638,108672,102144,128011,142090,131194,123266,89318,76121,70916,89296,75543,84778,87112,78691,75689,70659,64335,60261,57768,50623,55047,68509,65210,40229,19148,22110,21284,29405,31719],
-    utm:[88645,81266,70460,84342,99983,88112,63058,59904,53338,47927,41656,49428,63183,65670,59673,58178,53988,48192,46241,43616,40376,45298,59539,56415,31234,10609,13201,13533,23058,25113]
-  }
-};
-/* 30-week conversion rates (already in % form: 25.78 = 25.78%) */
-var CV=[28.11,28.54,29.15,29.36,29.49,29.14,23.62,28.02,29.28,30.18,28.15,29.13,27.82,30.02,30.68,28.93,29.96,29.39,28.26,28.89,27.89,27.82,27.0,26.02,25.0,22.86,21.04,22.24,21.4,22.14];
 
-/* ---- Supplementary series, same Wks MSTART–CW window as MDATA ---- */
-/* Landing page test: Page A = /learnmore, Page B = ?utm_campaign=gahB */
-var LP={
-  a:[0,0,17101,18622,18540,11404,29120,10433,2878,3,1,1,1,1,3,3,3,5,8,0,0,3414,7040,7230,4239,1573,1945,1897,3839,4310],
-  b:[0,0,4586,15478,12378,16462,11094,18141,14759,15293,14812,15492,14083,13590,13131,12344,11348,11376,9234,8080,7537,7892,7420,6831,6407,6289,6403,5570,4648,4330]
-};
-/* usga.org UTM visits (distinct from GAH UTM) */
-var UU=[92614,104576,100797,138875,150826,117050,100910,69985,62181,56255,53440,63456,73295,73605,67874,65280,60743,53748,51819,49294,44568,49582,66272,61051,35351,15050,17384,18892,27866,29608];
-/* Manage Membership login visits, and as % of GAH visits */
-var MML=[7629,7361,7179,8430,7765,6661,7869,6902,5900,6112,6224,6076,6022,5892,5196,5001,4534,4463,3802,3906,3116,2215,1312,1279,1279,1317,1273,1144,1056,1042];
-var MMP=[6.51,6.25,6.51,6.14,5.11,4.75,5.81,7.02,7.09,7.85,6.29,7.34,6.56,6.28,6.14,6.14,5.97,6.44,5.88,6.28,5.78,3.81,1.84,1.89,3.01,6.08,5.17,4.84,3.35,3.11];
-/* Week-aligned YoY — only weeks with both 2025 and 2026 data */
-var YOY={wks:[41,42,43,44,45,46,47],
-  gah25:[11266,14445,18931,22989,23629,19651,17215],gah26:[67825,42544,21644,24615,23629,31515,33515],
-  s125:[5645,7700,6593,6634,6569,5709,5246],       s126:[7975,7880,9225,8872,8049,6763,6040],
-  s625:[1584,2016,1755,1844,1719,1518,1423],       s626:[2075,1970,2109,1867,1790,1447,1337]};
+/* Field positions inside a weekly row */
+var F={wk:0,lbl:1,mo:2,uV:3,uPV:4,uUV:5,uUTM:6,gV:7,gPV:8,gUV:9,
+       gU:10,gUPV:11,gUUV:12,pA:13,pB:14,mm:15,
+       s1:16,s2:17,s3:18,s4a:19,s4b:20,s4:21,s5:22,s6:23};
+var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
-/* Utilities */
-function fmtK(v){return v>=1e6?(v/1e6).toFixed(2)+'M':v>=1e3?(v/1e3).toFixed(1)+'k':v.toString();}
-function pp(v){return(v*100).toFixed(1)+'%';}
-function pct(n,d){return((n/d)*100).toFixed(1)+'%';}
+/* The six-step spine. Verify Lookup and Clubs are optional branches off
+   Profile Lookup, not spine steps: in some weeks more people reach Profile
+   Info than ever touched Verify, so they cannot sit in the chain. */
+var SPINE=[
+  {k:'s1',n:'Get Started',    p:'homepage CTA'},
+  {k:'s2',n:'Become a Member',p:'/aga-search'},
+  {k:'s3',n:'Profile Lookup', p:'/profile-lookup'},
+  {k:'s4',n:'Profile Info',   p:'/profile-info'},
+  {k:'s5',n:'Address',        p:'/profile-address'},
+  {k:'s6',n:'Submit Payment', p:'/payment'}
+];
+
+var SEL={wk:null,cmp:'prev',metric:'v',gran:'w',range:52,step:'1',scat:'entry'};
+
+/* ---------- helpers ---------- */
 function set(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
+function html(id,t){var e=document.getElementById(id);if(e)e.innerHTML=t;}
+function fmtK(v){if(v==null)return'—';var a=Math.abs(v);
+  return a>=1e6?(v/1e6).toFixed(2)+'M':a>=1e3?(v/1e3).toFixed(1)+'k':String(Math.round(v));}
+function fmtY(v){var a=Math.abs(v);return a>=1e6?(v/1e6).toFixed(1)+'M':a>=1e3?Math.round(v/1e3)+'k':String(v);}
+function pp(x){return x==null?'—':(x*100).toFixed(1)+'%';}
+function pctOf(a,b){return b?(a/b*100).toFixed(1)+'%':'—';}
+function sgn(x,d){return(x>=0?'+':'')+x.toFixed(d==null?0:d);}
+function num(v){return v==null?'—':Math.round(v).toLocaleString();}
 
-/* Auto-generated hero insight and breakdown values */
-function genInsight(){
-  var gC=(WC.gahVis-WP.gahVis)/WP.gahVis*100;
-  var uC=(WC.vis-WP.vis)/WP.vis*100;
-  var utC=(WC.gahUtm-WP.gahUtm)/WP.gahUtm*100;
-  var cD=(WC.conv-0.27)*100;
-  var gD=gC>=0?'up '+Math.abs(gC).toFixed(0)+'%':'down '+Math.abs(gC).toFixed(0)+'%';
-  var uD=uC>=0?'up '+Math.abs(uC).toFixed(0)+'%':'down '+Math.abs(uC).toFixed(0)+'%';
-  var utD=utC>=0?'up '+Math.abs(utC).toFixed(0)+'%':'down '+Math.abs(utC).toFixed(0)+'%';
-  var cT=Math.abs(cD)<=1?'Conversion held at '+pp(WC.conv)+' \u2014 on the 27% baseline.':cD>0?'Conversion came in at '+pp(WC.conv)+', '+Math.abs(cD).toFixed(1)+' points above the 27% baseline.':'Conversion dipped to '+pp(WC.conv)+', '+Math.abs(cD).toFixed(1)+' points below the 27% baseline \u2014 worth monitoring.';
-  set('h-insight','GAH visits were '+gD+' WoW, driven by UTM traffic '+utD+' to '+fmtK(WC.gahUtm)+'. Total usga.org traffic moved '+uD+'. '+cT);
-  set('h-usga',fmtK(WC.vis));set('h-gah',fmtK(WC.gahVis));set('h-conv',pp(WC.conv));
-  var gEl=document.getElementById('h-gah-d');
-  if(gEl){gEl.textContent=(gC>=0?'\u25b2 +':'\u25bc ')+Math.abs(gC).toFixed(0)+'% vs prior week';gEl.className='kd '+(gC>=0?'up':'dn');}
-  var uEl=document.getElementById('h-usga-d');
-  if(uEl){uEl.textContent=(uC>=0?'\u25b2 +':'\u25bc ')+Math.abs(uC).toFixed(0)+'% vs prior week';uEl.className='kd '+(uC>=0?'up':'dn');}
-  var cEl=document.getElementById('h-conv-d');
-  if(cEl){if(Math.abs(cD)<=1){cEl.textContent='\u2194 on 27% baseline';cEl.className='kd nt';}else if(cD>0){cEl.textContent='\u25b2 '+Math.abs(cD).toFixed(1)+' pts above baseline';cEl.className='kd up';}else{cEl.textContent='\u25bc '+Math.abs(cD).toFixed(1)+' pts below baseline';cEl.className='kd dn';}}
-  set('b-utm',fmtK(WC.gahUtm));
-  set('b-utm-pct',pct(WC.gahUtm,WC.gahVis)+' of GAH visits this week');
-  var utEl=document.getElementById('b-utm-d');
-  if(utEl){utEl.textContent=(utC>=0?'\u25b2 +':'\u25bc ')+Math.abs(utC).toFixed(0)+'% vs prior week';utEl.className='bc-d '+(utC>=0?'up':'dn');}
-  set('b-s1',WC.s1.toLocaleString());
-  set('b-e1','\u2193 '+pp(WC.eff1)+' continued');
-  set('b-s2',WC.s2.toLocaleString());
-  set('b-s6',WC.s6.toLocaleString());
-  set('b-det',pp(WC.detour));
-  set('fy-label','FY 2026 \u00b7 Wks 1\u2013'+CW);
-  set('fy-usga',fmtK(FY.vis));
-  set('fy-gah',fmtK(FY.gahVis));
-  set('fy-gah-pct',pct(FY.gahVis,FY.vis)+' of usga.org');
-  set('fy-utm',fmtK(FY.gahUtm));
-  set('fy-utm-pct',pct(FY.gahUtm,FY.gahVis)+' of GAH (FY avg)');
-  set('fy-s6',FY.s6.toLocaleString());
-  set('fy-of','of '+FY.s1.toLocaleString()+' who started');
-  var pk=Math.max.apply(null,CV),pkW=CV.indexOf(pk)+MSTART;
-  set('ch-conv',pp(WC.conv));set('ch-det',pp(WC.detour));
-  set('ch-peak',pk.toFixed(1)+'%');set('ch-peak-wk','Week '+pkW);
-  set('ch-wk-lbl','FY2026 \u00b7 Wks '+MSTART+'\u2013'+CW);
-  set('wk-badge',CW_LABEL);set('ft-wk',CW_FOOT);set('tc-wk',CW);set('tc-wk-s',MSTART);
-}
+function rowOf(wk){for(var i=0;i<W26.length;i++)if(W26[i][F.wk]===wk)return W26[i];return null;}
+function idxOf(wk){for(var i=0;i<W26.length;i++)if(W26[i][F.wk]===wk)return i;return -1;}
+function row25(wk){for(var i=0;i<W25.length;i++)if(W25[i][F.wk]===wk)return W25[i];return null;}
+function LAST(){return W26[W26.length-1][F.wk];}
 
-/* Decision efficiency cards and narratives */
-function genEfficiency(){
-  var e1d=((WC.eff1-FYA.eff1)*100).toFixed(1);
-  var e2d=((WC.eff2-FYA.eff2)*100).toFixed(1);
-  var e3d=((WC.eff3-FYA.eff3)*100).toFixed(1);
-  set('de-e1',pp(WC.eff1));set('de-e2',pp(WC.eff2));set('de-e3',pp(WC.eff3));
-  set('de-e1-ctx',(e1d>=0?'+':'')+e1d+' pts vs FY avg '+pp(FYA.eff1));
-  set('de-e2-ctx',(e2d>=0?'+':'')+e2d+' pts vs FY avg '+pp(FYA.eff2));
-  set('de-e3-ctx',(e3d>=0?'+':'')+e3d+' pts vs FY avg '+pp(FYA.eff3));
-  var e1w=(WC.eff1-WP.eff1)*100,wP=e1w>=0;
-  var utC=(WC.gahUtm-WP.gahUtm)/WP.gahUtm*100;
-  set('wow-h',wP?'First-step completion improved week over week':'First-step completion dipped week over week');
-  set('wow-b','This week '+WC.s1.toLocaleString()+' people clicked Get Started, but only '+pp(WC.eff1)+' went on to become a member \u2014 '+(e1w>=0?'+':'')+e1w.toFixed(1)+' points '+(wP?'above':'below')+' last week\u2019s '+pp(WP.eff1)+'. UTM visits were '+(utC>=0?'up':'down')+' '+Math.abs(utC).toFixed(0)+'%, suggesting '+(wP?'audiences more engaged with the sign-up flow.':'newer audiences that may be less primed to complete the form.'));
-  var mD=(MOM.curEff1-MOM.prevEff1)*100;
-  set('mom-h',Math.abs(mD)<=1?'Step 1 efficiency held steady month over month':mD>0?'Step 1 efficiency improved month over month':'Step 1 efficiency softened month over month');
-  set('mom-b',MOM.curLabel+'\u2019s Step 1 average is '+(MOM.curEff1*100).toFixed(1)+'%, versus '+MOM.prevLabel+'\u2019s '+(MOM.prevEff1*100).toFixed(1)+'% \u2014 '+(Math.abs(mD)<=0.5?'essentially flat':(mD>0?'+':'')+mD.toFixed(1)+' points')+'.'+(Math.abs(mD)>2?' The gap reflects continued softening in sign-up flow completion as the year winds down.':' Both months reflect the late-season pattern: lower overall volume but consistent step-completion rates through the funnel.')+' Once users reach the payment step, '+pp(WC.eff3)+' complete it this week.');
-  var fD=(WC.eff1-FYA.eff1)*100,gain=Math.round(WC.s1*0.05*WC.eff3);
-  set('fy-h','First-step rate running '+(fD>=0?'above':'below')+' the full-year average');
-  set('fy-b','The FY average is '+pp(FYA.eff1)+' \u2014 this week is '+pp(WC.eff1)+'. Since Week 13, busier weeks have brought more clicks but lower follow-through on the first sign-up step. Once people reach the payment step, '+pp(WC.eff3)+' complete it. If Step 1 improved by 5 points, roughly '+gain.toLocaleString()+' more sign-ups would complete each week.');
-}
-
-/* Landing pages, audience mix, YoY */
-function dTag(el,pct,suffix){
-  if(!el)return;
-  var p=pct>=0;
-  el.textContent=(p?'▲ +':'▼ ')+Math.abs(pct).toFixed(0)+'%'+(suffix||'');
-  el.className='lp-sd '+(Math.abs(pct)<1?'nt':(p?'up':'dn'));
-}
-function genExtras(){
-  var n=LP.a.length,i=n-1;
-  var a=LP.a[i],b=LP.b[i],ap=LP.a[i-1],bp=LP.b[i-1];
-  set('lp-a',fmtK(a));set('lp-b',fmtK(b));
-  dTag(document.getElementById('lp-a-d'),ap?(a-ap)/ap*100:0,' WoW');
-  dTag(document.getElementById('lp-b-d'),bp?(b-bp)/bp*100:0,' WoW');
-  set('lp-share',pct(a+b,WC.gahUtm));
-  /* Page A run history, derived rather than hard-coded */
-  var run=0;for(var k=i;k>=0&&LP.a[k]>100;k--)run++;
-  var launch=LP.a.findIndex(function(x){return x>100;});
-  var d0=-1,d1=-1;
-  for(var k2=launch;k2<=i;k2++){
-    if(LP.a[k2]<=100){if(d0<0)d0=k2;d1=k2;}
-    else if(d0>=0&&d1<i&&LP.a[k2]>100&&d1>=d0&&k2>d1){break;}
+/* Mean of rows, returned in row shape so callers treat it like a week */
+function meanRows(rows){
+  if(!rows.length)return null;
+  var o=rows[0].slice();
+  for(var f=3;f<=F.s6;f++){
+    var sum=0,n=0;
+    for(var i=0;i<rows.length;i++){var x=rows[i][f];if(x!=null){sum+=x;n++;}}
+    o[f]=n?sum/n:null;
   }
-  var bLaunch=LP.b.findIndex(function(x){return x>100;});
-  set('lp-note',(d0>=0
-      ? 'Page A went dark Wks '+(d0+MSTART)+'–'+(d1+MSTART)+' (under 100 visits/wk), then relaunched — '+run+' weeks live in the current run. '
-      : 'Page A has '+run+' weeks live in the current run. ')
-    +'Page B has run continuously since Wk '+(bLaunch+MSTART)+'.');
+  o[F.lbl]=rows.length+'-week average';
+  return o;
+}
+function sumRows(rows,f){var s=0;for(var i=0;i<rows.length;i++)if(rows[i][f]!=null)s+=rows[i][f];return s;}
+function upTo(wk){var o=[];for(var i=0;i<W26.length;i++){if(W26[i][F.wk]<=wk)o.push(W26[i]);}return o;}
 
-  /* Audience mix */
-  var m=MMP[i],mp=MMP[i-1],low=Math.min.apply(null,MMP),lowW=MMP.indexOf(low)+MSTART;
-  set('mx-pct',m.toFixed(1)+'%');
-  set('mx-now',m.toFixed(1)+'% · '+MML[i].toLocaleString()+' logins');
-  set('mx-prev',mp.toFixed(1)+'% · '+MML[i-1].toLocaleString());
-  set('mx-low',low.toFixed(1)+'% · Wk '+lowW);
-  set('mx-note',m<mp
-    ? 'Falling share means the incoming mix is tilting back toward new prospects — the pattern seen while paid traffic is running.'
-    : 'Rising share means proportionally more existing members and fewer new prospects in the mix.');
+/* The comparison basis for the selected week */
+function cmpBasis(){
+  var wk=SEL.wk,i=idxOf(wk);
+  if(SEL.cmp==='prev')  return{r:i>0?W26[i-1]:null,label:'prior week',short:'vs prior week'};
+  if(SEL.cmp==='yoy')   return{r:row25(wk),label:'the same week last year',short:'vs last year'};
+  if(SEL.cmp==='avg4')  return{r:meanRows(W26.slice(Math.max(0,i-4),i)),label:'the trailing 4-week average',short:'vs 4-wk avg'};
+  if(SEL.cmp==='avg13') return{r:meanRows(W26.slice(Math.max(0,i-13),i)),label:'the trailing 13-week average',short:'vs 13-wk avg'};
+  return{r:meanRows(upTo(wk)),label:'the year-to-date average',short:'vs YTD avg'};
+}
+
+/* YTD aggregate rate into each spine step — the baseline proxy */
+function baselines(wk){
+  var rows=upTo(wk),t={},b=[];
+  SPINE.forEach(function(s){t[s.k]=sumRows(rows,F[s.k]);});
+  for(var i=1;i<SPINE.length;i++){
+    var a=t[SPINE[i-1].k];
+    b.push(a?t[SPINE[i].k]/a*100:0);
+  }
+  return{base:b,tot:t,e2e:t.s1?t.s6/t.s1*100:0,
+    verify:t.s3?sumRows(rows,F.s4a)/t.s3*100:0,
+    clubs:sumRows(rows,F.s4a)?sumRows(rows,F.s4b)/sumRows(rows,F.s4a)*100:0};
+}
+
+/* Per-step detail for the selected week, including what each gap is worth */
+function funnelCalc(){
+  var r=rowOf(SEL.wk),c=cmpBasis().r,B=baselines(SEL.wk),end=r[F.s6],out=[];
+  for(var i=0;i<SPINE.length;i++){
+    var k=SPINE[i].k,o={n:SPINE[i].n,p:SPINE[i].p,cur:r[F[k]],prev:c?c[F[k]]:null};
+    o.chg=(o.prev)?(o.cur-o.prev)/o.prev*100:null;
+    if(i>0){
+      var up=r[F[SPINE[i-1].k]];
+      o.rate=up?o.cur/up*100:0;
+      o.base=B.base[i-1];
+      o.gap=o.rate-o.base;
+      o.gain=o.rate>0?end*(o.base/o.rate-1):0;
+    }
+    out.push(o);
+  }
+  out.B=B;
+  return out;
+}
+
+/* Series over a window, for charts */
+function windowRows(){
+  var i=idxOf(SEL.wk),n=SEL.range||W26.length;
+  return W26.slice(Math.max(0,i-n+1),i+1);
+}
+
+/* Monthly rollup of 2026 from the weekly rows (month = week's start month) */
+function monthly26(upToWk){
+  var m={},o=[];
+  W26.forEach(function(r){
+    if(upToWk!=null&&r[F.wk]>upToWk)return;
+    var k=r[F.mo];
+    if(!m[k])m[k]={mo:k,gV:0,gU:0,s1:0,s6:0,wks:0};
+    m[k].gV+=r[F.gV];m[k].gU+=r[F.gU];m[k].s1+=r[F.s1];m[k].s6+=r[F.s6];m[k].wks++;
+  });
+  for(var k in m)o.push(m[k]);
+  o.sort(function(a,b){return a.mo-b.mo;});
+  return o;
+}
+function monthHist(yr){
+  var o=[];for(var i=0;i<MONH.length;i++)if(MONH[i][0]===yr)o.push(MONH[i]);return o;
+}
+
+/* ---------- rendering ---------- */
+function renderHero(){
+  var r=rowOf(SEL.wk),cb=cmpBasis(),c=cb.r;
+  set('wk-badge','Week '+SEL.wk+' · '+r[F.lbl]+', 2026');
+  set('ft-wk','Week '+SEL.wk+', '+r[F.lbl]+', 2026');
+  set('ex-wk','FY2026 · Wk '+SEL.wk);
+  set('h-usga',fmtK(r[F.uV]));set('h-gah',fmtK(r[F.gV]));set('h-s6',num(r[F.s6]));
+  var conv=r[F.s1]?r[F.s6]/r[F.s1]:null;
+  set('h-conv',pp(conv));
+  function tag(id,cur,prevv,isPts){
+    var e=document.getElementById(id);if(!e)return;
+    if(prevv==null||!prevv){e.textContent='no comparison available';e.className='kd nt';return;}
+    var d=isPts?(cur-prevv)*100:(cur-prevv)/prevv*100;
+    var flat=Math.abs(d)<(isPts?0.5:1);
+    e.textContent=(flat?'↔ ':(d>=0?'▲ +':'▼ '))+(flat?'':Math.abs(d).toFixed(isPts?1:0))+(isPts?' pts ':'% ')+cb.short;
+    e.className='kd '+(flat?'nt':(d>=0?'up':'dn'));
+  }
+  tag('h-usga-d',r[F.uV],c?c[F.uV]:null);
+  tag('h-gah-d',r[F.gV],c?c[F.gV]:null);
+  tag('h-s6-d',r[F.s6],c?c[F.s6]:null);
+  tag('h-conv-d',conv,c&&c[F.s1]?c[F.s6]/c[F.s1]:null,true);
+
+  var gD=c&&c[F.gV]?(r[F.gV]-c[F.gV])/c[F.gV]*100:0;
+  var uD=c&&c[F.gU]?(r[F.gU]-c[F.gU])/c[F.gU]*100:0;
+  var B=baselines(SEL.wk);
+  set('h-ht','Week '+SEL.wk+' — '+r[F.lbl]);
+  set('h-insight','GAH visits '+(gD>=0?'rose ':'fell ')+Math.abs(gD).toFixed(0)+'% against '+cb.label+', with UTM traffic '+(uD>=0?'up ':'down ')+Math.abs(uD).toFixed(0)+'% to '+fmtK(r[F.gU])+'. '
+    +num(r[F.s1])+' people started the flow and '+num(r[F.s6])+' completed, a '+pp(conv)+' end-to-end rate against the '+B.e2e.toFixed(1)+'% year-to-date average.');
+  set('ctl-note','Showing Week '+SEL.wk+' of 2026 against '+cb.label+'. Every figure, baseline and chart below follows this selection.');
+}
+
+function renderFunnel(){
+  var Fn=funnelCalc(),B=Fn.B,r=rowOf(SEL.wk),cb=cmpBasis(),h='',maxc=Fn[0].cur;
+  Fn.forEach(function(o,i){
+    var isEnd=i===Fn.length-1;
+    var ch=o.chg==null?'—':sgn(o.chg)+'%';
+    var cc=o.chg==null?'nt':(Math.abs(o.chg)<1?'nt':(o.chg>=0?'up':'dn'));
+    var rate=i===0?'—':o.rate.toFixed(1)+'%';
+    var base=i===0?'—':o.base.toFixed(1)+'%';
+    var gap=i===0?'—':sgn(o.gap,1);
+    var gc=i===0?'nt':(o.gap>=-1?'up':'dn');
+    var gain=(i===0||o.gain<=1)?'—':'+'+Math.round(o.gain).toLocaleString()+'/wk';
+    h+='<div class="fnr">'
+      +'<span class="fnr-n"><span class="fnr-t">'+o.n+'</span><span class="fnr-s">'+o.p+'</span>'
+      +'<span class="fn-bar"><span class="fn-bf'+(i>0&&o.gap<-3?' leak':'')+'" style="width:'+(o.cur/maxc*100).toFixed(1)+'%"></span></span></span>'
+      +'<span class="fnr-c'+(isEnd?' end':'')+'">'+num(o.cur)+'</span>'
+      +'<span class="fnr-w '+cc+'">'+ch+'</span>'
+      +'<span class="fnr-r">'+rate+'</span><span class="fnr-b">'+base+'</span>'
+      +'<span class="fnr-d '+gc+'">'+gap+'</span>'
+      +'<span class="fnr-g '+((i===0||o.gain<=1)?'ok':'')+'">'+gain+'</span></div>';
+  });
+  html('fn-rows',h);
+
+  var vr=r[F.s3]?r[F.s4a]/r[F.s3]*100:0, cl=r[F.s4a]?r[F.s4b]/r[F.s4a]*100:0;
+  var bh='';
+  [['Verify Lookup','/verify-lookup',r[F.s4a],vr,B.verify,'Profile Lookup'],
+   ['Club selection','/profile-clubs',r[F.s4b],cl,B.clubs,'Verify Lookup']].forEach(function(b){
+    var g=b[3]-b[4];
+    bh+='<div class="fn-brr"><span>'+b[0]+' <span style="color:var(--text3)">· '+b[1]+'</span></span>'
+      +'<span><span class="fn-brv">'+num(b[2])+'</span> <span style="color:var(--text3)">'+b[3].toFixed(1)+'% of '+b[5]+'</span> '
+      +'<span class="'+(Math.abs(g)<=1?'nt':(g>=0?'up':'dn'))+'">'+sgn(g,1)+'</span></span></div>';
+  });
+  html('fn-branches',bh);
+
+  var e2e=Fn[0].cur?Fn[5].cur/Fn[0].cur*100:0;
+  var tot=Fn.reduce(function(a,o){return a+(o.gain>1?o.gain:0);},0);
+  html('fn-sum','End-to-end <b>'+e2e.toFixed(1)+'%</b> vs YTD average '+B.e2e.toFixed(1)+'%<br>Full recovery to average worth <b>+'+Math.round(tot).toLocaleString()+' sign-ups/wk</b>');
+  var ranked=Fn.filter(function(o){return o.gain>1;}).sort(function(a,b){return b.gain-a.gain;});
+  var above=Fn.filter(function(o){return o.base&&o.gap>0;}).map(function(o){return o.n;});
+  set('fn-note','Step rate is the share of people who reached the step above who went on to reach this one. "YTD avg" is the Wks 1–'+SEL.wk+' aggregate for that same step — the fairest proxy for normal, since it absorbs seasonal swings. "Recoverable" is the extra completed sign-ups per week if that one step returned to its average while every other step stayed where it is. "Chg" compares against '+cb.label+'.'
+    +(above.length?' Running above average: '+above.join(', ')+'.':'')
+    +(ranked.length?' Biggest single opportunity: '+ranked[0].n+' at +'+Math.round(ranked[0].gain).toLocaleString()+'/wk.':''));
+  return Fn;
+}
+
+/* Sign-ups = visits x entry rate x funnel rate. Split the change three ways. */
+function bridgeCalc(){
+  var r=rowOf(SEL.wk),c=cmpBasis().r;
+  if(!c||!c[F.gV]||!c[F.s1])return null;
+  var V0=c[F.gV],a0=c[F.s1]/c[F.gV],b0=c[F.s6]/c[F.s1];
+  var V1=r[F.gV],a1=r[F.s1]/r[F.gV],b1=r[F.s6]/r[F.s1];
+  var vol=(V1-V0)*a0*b0, ent=V1*(a1-a0)*b0, fun=V1*a1*(b1-b0);
+  return{start:V0*a0*b0,end:V1*a1*b1,vol:vol,ent:ent,fun:fun,
+         a0:a0,a1:a1,b0:b0,b1:b1,V0:V0,V1:V1};
+}
+
+function renderBridge(){
+  var br=bridgeCalc(),cb=cmpBasis();
+  set('br-hd','Contribution to the change in completed sign-ups, vs '+cb.label);
+  if(!br){set('br-note','No comparison basis available for this week.');html('br-sum','');return null;}
+  var net=br.end-br.start;
+  html('br-sum','Net change <b>'+sgn(Math.round(net))+' sign-ups</b><br>'+num(br.start)+' → '+num(br.end));
+  var parts=[['Traffic volume',br.vol],['Entry rate',br.ent],['Funnel completion',br.fun]];
+  var driver=parts.slice().sort(function(a,b){return Math.abs(b[1])-Math.abs(a[1]);})[0];
+  set('br-note','Completed sign-ups are visits × the share who click Get Started × the share who finish. '
+    +'Holding the other two fixed, traffic moved the number by '+sgn(Math.round(br.vol))+', the entry rate by '+sgn(Math.round(br.ent))+', and funnel completion by '+sgn(Math.round(br.fun))+'. '
+    +'The dominant driver was '+driver[0].toLowerCase()+' at '+sgn(Math.round(driver[1]))+'. '
+    +'Entry rate went '+(br.a1>=br.a0?'up':'down')+' from '+(br.a0*100).toFixed(1)+'% to '+(br.a1*100).toFixed(1)+'% of visits; funnel completion '+(br.b1>=br.b0?'up':'down')+' from '+(br.b0*100).toFixed(1)+'% to '+(br.b1*100).toFixed(1)+'%.');
+  return br;
+}
+
+/* ---------- charts ---------- */
+var charts={};
+function mk(id,cfg){
+  var el=document.getElementById(id);if(!el||typeof Chart==='undefined')return;
+  if(charts[id])charts[id].destroy();
+  charts[id]=new Chart(el,cfg);
+}
+var AX={grid:{color:'rgba(0,0,0,0.04)',lineWidth:.5},border:{display:false},ticks:{color:'#9CA3AF',font:{size:9}}};
+function xax(extra){return Object.assign({grid:{display:false},border:{display:false},ticks:{color:'#9CA3AF',font:{size:9},maxTicksLimit:8}},extra||{});}
+function tip(cb){return{mode:'index',intersect:false,backgroundColor:'rgba(0,15,45,0.93)',titleColor:'rgba(255,255,255,0.5)',bodyColor:'#fff',padding:10,callbacks:cb||{}};}
+function leg(on){return{display:!!on,position:'bottom',labels:{boxWidth:10,boxHeight:2,font:{size:9},color:'#6B7280',padding:8}};}
+
+function buildTraffic(){
+  var M={v:[F.uV,F.gV,F.gU],pv:[F.uPV,F.gPV,F.gUPV],uv:[F.uUV,F.gUV,F.gUUV]}[SEL.metric];
+  var labels,d0,d1,d2,sub;
+  if(SEL.gran==='m'){
+    var mm=monthly26(SEL.wk);
+    labels=mm.map(function(x){return MONTHS[x.mo-1];});
+    d0=null;d1=mm.map(function(x){return x.gV;});d2=mm.map(function(x){return x.gU;});
+    sub='Monthly totals · 2026 through Week '+SEL.wk;
+  }else{
+    var rows=windowRows();
+    labels=rows.map(function(r){return'Wk'+r[F.wk];});
+    d0=rows.map(function(r){return r[M[0]];});
+    d1=rows.map(function(r){return r[M[1]];});
+    d2=rows.map(function(r){return r[M[2]];});
+    sub='Weeks '+rows[0][F.wk]+'–'+rows[rows.length-1][F.wk]+' · FY2026';
+  }
+  set('tc-sub',sub);
+  var ds=[];
+  if(d0)ds.push({label:'usga.org',data:d0,borderColor:'#00285C',backgroundColor:'rgba(0,40,92,0.04)',borderWidth:2,fill:true,tension:.3,pointRadius:0});
+  ds.push({label:'getahandicap.usga.org',data:d1,borderColor:'#4A9FD8',backgroundColor:'transparent',borderWidth:2,fill:false,tension:.3,pointRadius:0});
+  ds.push({label:'GAH UTM',data:d2,borderColor:'#8A9A3B',backgroundColor:'transparent',borderWidth:1.6,borderDash:[4,3],fill:false,tension:.3,pointRadius:0});
+  mk('tchart',{type:'line',data:{labels:labels,datasets:ds},options:{responsive:true,maintainAspectRatio:false,animation:false,
+    plugins:{legend:leg(false),tooltip:tip({label:function(c){return' '+c.dataset.label+': '+fmtY(c.parsed.y);}})},
+    scales:{x:xax(),y:Object.assign({},AX,{ticks:Object.assign({},AX.ticks,{callback:fmtY})})}}});
+  if(SEL.gran==='m'){
+    var mm2=monthly26(SEL.wk),lastM=mm2[mm2.length-1];
+    set('tc-note','Monthly totals roll up the weekly rows, counting each week to the month holding most of its days.'
+      +(lastM&&lastM.wks<4?' '+MONTHS[lastM.mo-1]+' covers only '+lastM.wks+' week'+(lastM.wks>1?'s':'')+' so far, so its bar sits low until the month fills in.':''));
+  }else{
+    set('tc-note','usga.org is shown filled; the GAH site and its UTM-tagged subset are drawn on the same axis to keep the scale honest.');
+  }
+}
+
+function buildFunnelChart(){
+  var rows=windowRows(),B=baselines(SEL.wk),ser,base,lbl;
+  if(SEL.step==='e2e'){
+    ser=rows.map(function(r){return r[F.s1]?+(r[F.s6]/r[F.s1]*100).toFixed(2):null;});
+    base=B.e2e;lbl='End-to-end';
+  }else{
+    var i=+SEL.step,a=F[SPINE[i-1].k],b=F[SPINE[i].k];
+    ser=rows.map(function(r){return r[a]?+(r[b]/r[a]*100).toFixed(1):null;});
+    base=B.base[i-1];lbl=i+'→'+(i+1);
+  }
+  var n=ser.length,cur=ser[n-1],clean=ser.filter(function(x){return x!=null;});
+  var lo=Math.min.apply(null,clean),hi=Math.max.apply(null,clean);
+  var loW=rows[ser.indexOf(lo)][F.wk],hiW=rows[ser.indexOf(hi)][F.wk];
+  var below=cur<base;
+  mk('fn-chart',{type:'line',data:{labels:rows.map(function(r){return'Wk'+r[F.wk];}),datasets:[
+    {label:'Step rate',data:ser,borderColor:below?'#BF0D3E':'#00285C',backgroundColor:'transparent',borderWidth:2,fill:false,tension:.25,
+     pointRadius:ser.map(function(_,i){return i===n-1?4:0;}),pointBackgroundColor:below?'#BF0D3E':'#00285C',pointBorderColor:'#fff',pointBorderWidth:1.5},
+    {label:'YTD average '+base.toFixed(1)+'%',data:new Array(n).fill(base),borderColor:'#9CA3AF',backgroundColor:'transparent',borderWidth:1.2,borderDash:[4,4],fill:false,pointRadius:0}
+  ]},options:{responsive:true,maintainAspectRatio:false,animation:false,
+    plugins:{legend:leg(true),tooltip:tip({label:function(c){return' '+c.dataset.label+': '+c.parsed.y.toFixed(1)+'%';}})},
+    scales:{x:xax(),y:Object.assign({},AX,{ticks:Object.assign({},AX.ticks,{maxTicksLimit:5,callback:function(v){return v.toFixed(0)+'%';}})})}}});
+  var g=cur-base;
+  set('fn-cs',lbl+' · now '+cur.toFixed(1)+'%, '+(Math.abs(g)<0.1?'level with':(g>0?sgn(g,1)+' pts above':g.toFixed(1)+' pts below'))
+    +' the YTD average of '+base.toFixed(1)+'%. Over this range, peak '+hi.toFixed(1)+'% in Wk '+hiW+', trough '+lo.toFixed(1)+'% in Wk '+loW+'.');
+}
+
+function buildBridge(br){
+  if(!br)return;
+  /* A waterfall needs floating bars: each segment spans [running total before,
+     running total after]. Chart.js stacks positives and negatives on separate
+     piles, so a stacked base dataset will not place these correctly. */
+  var net=br.end-br.start;
+  var c0=0,c1=br.vol,c2=br.vol+br.ent;
+  var segs=[
+    {l:['Traffic','volume'],     v:br.vol, span:[c0,c1]},
+    {l:['Entry','rate'],         v:br.ent, span:[c1,c2]},
+    {l:['Funnel','completion'],  v:br.fun, span:[c2,net]},
+    {l:['Net','change'],         v:net,    span:[0,net]}
+  ];
+  mk('br-chart',{type:'bar',data:{labels:segs.map(function(s){return s.l;}),datasets:[
+    {label:'Contribution',data:segs.map(function(s){return s.span;}),borderRadius:3,barPercentage:.62,
+     backgroundColor:segs.map(function(s,i){return i===3?'#00285C':(s.v>=0?'#059669':'#BF0D3E');})}
+  ]},options:{responsive:true,maintainAspectRatio:false,animation:false,
+    plugins:{legend:leg(false),tooltip:{backgroundColor:'rgba(0,15,45,0.93)',titleColor:'rgba(255,255,255,0.5)',bodyColor:'#fff',padding:10,
+      callbacks:{title:function(c){return c[0].label.replace(',',' ');},
+                 label:function(c){return' '+sgn(Math.round(segs[c.dataIndex].v))+' sign-ups';}}}},
+    scales:{x:xax({ticks:{color:'#6B7280',font:{size:9},maxRotation:0,autoSkip:false}}),
+      y:Object.assign({},AX,{grid:{color:function(c){return c.tick.value===0?'rgba(0,0,0,0.25)':'rgba(0,0,0,0.04)';},lineWidth:function(c){return c.tick.value===0?1:.5;}},
+        ticks:Object.assign({},AX.ticks,{callback:function(v){return sgn(v);}})})}}});
+}
+
+function buildScatter(){
+  var rows=windowRows().filter(function(r){return r[F.s1]&&r[F.gV];});
+  var isEntry=SEL.scat==='entry';
+  var yLab=isEntry?'Get Started rate':'End-to-end conversion';
+  var pts=rows.map(function(r){
+    return{x:r[F.gV],y:+((isEntry?r[F.s1]/r[F.gV]:r[F.s6]/r[F.s1])*100).toFixed(2),wk:r[F.wk]};});
+  /* least squares on (visits, conversion) */
+  var n=pts.length,sx=0,sy=0,sxy=0,sxx=0,syy=0;
+  pts.forEach(function(p){sx+=p.x;sy+=p.y;sxy+=p.x*p.y;sxx+=p.x*p.x;syy+=p.y*p.y;});
+  var den=(n*sxx-sx*sx),slope=den?(n*sxy-sx*sy)/den:0,icpt=(sy-slope*sx)/n;
+  var r=(n*sxy-sx*sy)/Math.sqrt(Math.max(1e-9,(n*sxx-sx*sx)*(n*syy-sy*sy)));
+  var xs=pts.map(function(p){return p.x;}),x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs);
+  var cur=SEL.wk;
+  mk('sc-chart',{type:'scatter',data:{datasets:[
+    {label:'Weeks',data:pts,pointRadius:pts.map(function(p){return p.wk===cur?6:3.5;}),
+     pointBackgroundColor:pts.map(function(p){return p.wk===cur?'#BF0D3E':'rgba(0,40,92,0.45)';}),
+     pointBorderColor:pts.map(function(p){return p.wk===cur?'#fff':'transparent';}),pointBorderWidth:1.5},
+    {type:'line',label:'Trend',data:[{x:x0,y:icpt+slope*x0},{x:x1,y:icpt+slope*x1}],
+     borderColor:'#9CA3AF',borderWidth:1.2,borderDash:[4,4],pointRadius:0,fill:false}
+  ]},options:{responsive:true,maintainAspectRatio:false,animation:false,
+    plugins:{legend:leg(false),tooltip:{backgroundColor:'rgba(0,15,45,0.93)',titleColor:'rgba(255,255,255,0.5)',bodyColor:'#fff',padding:10,
+      callbacks:{label:function(c){var p=c.raw;return p.wk?[' Week '+p.wk,' '+fmtY(p.x)+' visits',' '+p.y.toFixed(1)+'% conversion']:'';}}}},
+    scales:{x:Object.assign({},AX,{title:{display:true,text:'GAH visits',color:'#9CA3AF',font:{size:9}},ticks:Object.assign({},AX.ticks,{callback:fmtY})}),
+      y:Object.assign({},AX,{title:{display:true,text:yLab,color:'#9CA3AF',font:{size:9}},ticks:Object.assign({},AX.ticks,{callback:function(v){return v.toFixed(0)+'%';}})})}}});
+  var strength=Math.abs(r)>=.7?'a strong':Math.abs(r)>=.4?'a moderate':Math.abs(r)>=.2?'a weak':'essentially no';
+  var per10k=slope*10000;
+  set('sc-note','Each dot is one week in the selected range; the current week is highlighted. '+yLab+' shows '+strength+' '+(r<0?'negative':'positive')+' relationship with volume (r = '+r.toFixed(2)+'). '
+    +(Math.abs(r)>=.2
+      ? 'The fitted line implies about '+Math.abs(per10k).toFixed(1)+' points '+(per10k<0?'lower':'higher')+' per extra 10k weekly visits. '
+        +(isEntry
+          ? (per10k<0?'Bigger weeks are paid-traffic weeks, and that traffic clicks Get Started at a much lower rate — so volume and intent trade off directly.'
+                     :'Bigger weeks are also higher-intent weeks here.')
+          : 'Treat this one with care: traffic and conversion both drifted down across the year, so part of any relationship here is the season moving both, not volume causing conversion.')
+      : 'Volume alone does not explain this, so the funnel steps are the place to look rather than traffic quality.'));
+}
+
+function buildSeasonality(){
+  var m26=monthly26(SEL.wk),cur=rowOf(SEL.wk)[F.mo];
+  function serFor(yr){
+    var h=monthHist(yr),out=new Array(12).fill(null);
+    h.forEach(function(x){out[x[1]-1]=x[2];});
+    return out;
+  }
+  var s24=serFor(2024),s25=serFor(2025),s26=new Array(12).fill(null),wks=new Array(12).fill(0);
+  m26.forEach(function(x){s26[x.mo-1]=x.gV;wks[x.mo-1]=x.wks;});
+  /* A month still in progress has fewer weeks than it will end with. Comparing a
+     part-month against a whole one invents a decline, so partial months are drawn
+     hollow and excluded from the comparison below. */
+  var partial=function(i){return wks[i]>0&&wks[i]<4;};
+  var lastFull=-1;
+  for(var i=0;i<12;i++)if(wks[i]>=4)lastFull=i;
+
+  mk('se-chart',{type:'line',data:{labels:MONTHS,datasets:[
+    {label:'2024',data:s24,borderColor:'#C7CDD6',backgroundColor:'transparent',borderWidth:1.6,tension:.3,pointRadius:0,fill:false},
+    {label:'2025',data:s25,borderColor:'#4A9FD8',backgroundColor:'transparent',borderWidth:1.8,tension:.3,pointRadius:0,fill:false},
+    {label:'2026',data:s26,borderColor:'#BF0D3E',backgroundColor:'transparent',borderWidth:2.4,tension:.3,fill:false,
+     pointRadius:s26.map(function(v,i){return v==null?0:(partial(i)?5:(i===lastFull?4:0));}),
+     pointStyle:s26.map(function(v,i){return partial(i)?'circle':'circle';}),
+     pointBackgroundColor:s26.map(function(v,i){return partial(i)?'#fff':'#BF0D3E';}),
+     pointBorderColor:'#BF0D3E',pointBorderWidth:2}
+  ]},options:{responsive:true,maintainAspectRatio:false,animation:false,
+    plugins:{legend:leg(true),tooltip:tip({label:function(c){
+      if(c.parsed.y==null)return'';
+      var pt=c.dataset.label==='2026'&&partial(c.dataIndex)?' ('+wks[c.dataIndex]+' wk so far)':'';
+      return' '+c.dataset.label+': '+fmtY(c.parsed.y)+' visits'+pt;}})},
+    scales:{x:xax({ticks:{color:'#9CA3AF',font:{size:9},maxTicksLimit:12}}),
+      y:Object.assign({},AX,{ticks:Object.assign({},AX.ticks,{callback:fmtY})})}}});
+
+  /* compare on the latest month that is actually complete */
+  var ci=lastFull,c26=ci>=0?s26[ci]:null,c25=ci>=0?s25[ci]:null,c24=ci>=0?s24[ci]:null;
+  var done=s26.filter(function(x){return x!=null;});
+  var pk=s26.indexOf(Math.max.apply(null,done));
+  html('se-sum',(c26&&c25?MONTHS[ci]+' vs '+MONTHS[ci]+' 2025 <b>'+sgn((c26/c25-1)*100)+'%</b><br>':'')
+    +'2026 peak: <b>'+MONTHS[pk]+'</b> at '+fmtK(s26[pk]));
+  var partNote=partial(cur-1)
+    ? MONTHS[cur-1]+' 2026 covers only '+wks[cur-1]+' week'+(wks[cur-1]>1?'s':'')+' so far, so it is drawn hollow and left out of the comparison. '
+    : '';
+  set('se-note','Monthly GAH visits by calendar month. 2024 and 2025 come from the workbook’s monthly tab; 2026 rolls up from the weekly rows. '+partNote
+    +(c26&&c25?'On the last complete month, '+MONTHS[ci]+' 2026 ran '+Math.abs((c26/c25-1)*100).toFixed(0)+'% '+(c26>c25?'above':'below')+' '+MONTHS[ci]+' 2025'
+      +(c24?' and '+Math.abs((c26/c24-1)*100).toFixed(0)+'% '+(c26>c24?'above':'below')+' 2024':'')+'. ':'')
+    +'The shape matters more than the level: GAH demand tracks the golf season across all three years, so a winter trough is seasonal rather than a performance problem.');
+}
+
+function buildLP(){
+  var rows=windowRows();
+  var a=rows.map(function(r){return r[F.pA];}),b=rows.map(function(r){return r[F.pB];});
+  mk('lp-chart',{type:'line',data:{labels:rows.map(function(r){return'Wk'+r[F.wk];}),datasets:[
+    {label:'Page A',data:a,borderColor:'#BF0D3E',backgroundColor:'transparent',borderWidth:1.8,fill:false,tension:.3,pointRadius:0},
+    {label:'Page B',data:b,borderColor:'#4A9FD8',backgroundColor:'transparent',borderWidth:1.8,fill:false,tension:.3,pointRadius:0}
+  ]},options:{responsive:true,maintainAspectRatio:false,animation:false,
+    plugins:{legend:leg(true),tooltip:tip({label:function(c){return' '+c.dataset.label+': '+fmtY(c.parsed.y);}})},
+    scales:{x:xax(),y:Object.assign({},AX,{ticks:Object.assign({},AX.ticks,{maxTicksLimit:4,callback:fmtY})})}}});
+}
+
+/* ---------- side panels ---------- */
+function renderPanels(){
+  var r=rowOf(SEL.wk),i=idxOf(SEL.wk),prev=i>0?W26[i-1]:null,cb=cmpBasis();
+
+  /* landing pages */
+  var a=r[F.pA],b=r[F.pB];
+  set('lp-a',fmtK(a));set('lp-b',fmtK(b));
+  function d(id,cur,p){
+    var e=document.getElementById(id);if(!e)return;
+    if(!p){e.textContent='—';e.className='lp-sd nt';return;}
+    var x=(cur-p)/p*100;
+    e.textContent=(x>=0?'▲ +':'▼ ')+Math.abs(x).toFixed(0)+'% WoW';
+    e.className='lp-sd '+(Math.abs(x)<1?'nt':(x>=0?'up':'dn'));
+  }
+  d('lp-a-d',a,prev?prev[F.pA]:null);d('lp-b-d',b,prev?prev[F.pB]:null);
+  set('lp-share',pctOf(a+b,r[F.gU]));
+  var live=0;for(var k=i;k>=0&&W26[k][F.pA]>100;k--)live++;
+  var first=0;while(first<W26.length&&W26[first][F.pB]<=100)first++;
+  set('lp-note','Page A has '+live+' consecutive weeks live at the selected week. Page B has run continuously since Wk '+(first<W26.length?W26[first][F.wk]:'—')+'. Combined they are '+pctOf(a+b,r[F.gU])+' of UTM-driven GAH visits.');
+
+  /* audience mix */
+  var mm=r[F.mm],mp=prev?prev[F.mm]:null;
+  var clean=W26.filter(function(x){return x[F.mm]!=null&&x[F.gV];});
+  var pctv=function(x){return x[F.mm]/x[F.gV]*100;};
+  if(mm==null){
+    set('mx-pct','—');set('mx-now','withheld for Wk '+SEL.wk);
+    set('mx-note','The Manage Membership login column reported a sharp rise in a week GAH visits fell, which is a tracking fault rather than behaviour, so this week is withheld.');
+  }else{
+    var m=mm/r[F.gV]*100;
+    set('mx-pct',m.toFixed(1)+'%');
+    set('mx-now',m.toFixed(1)+'% · '+num(mm)+' logins');
+    set('mx-note',(mp&&m<mp/prev[F.gV]*100)
+      ? 'A falling share means the incoming mix is tilting toward new prospects — the pattern seen while paid traffic runs.'
+      : 'A rising share means proportionally more existing members and fewer new prospects in the mix.');
+  }
+  set('mx-prev',mp!=null&&prev[F.gV]?(mp/prev[F.gV]*100).toFixed(1)+'% · '+num(mp):'—');
+  if(clean.length){
+    var lo=clean.reduce(function(p,c){return pctv(c)<pctv(p)?c:p;});
+    set('mx-low',pctv(lo).toFixed(1)+'% · Wk '+lo[F.wk]);
+  }
 
   /* YoY */
-  var rows=[['GAH visits',YOY.gah25,YOY.gah26,1],['Get Started clicks',YOY.s125,YOY.s126,0],['Completed sign-ups',YOY.s625,YOY.s626,0]];
-  var h='',j=YOY.wks.length-1;
-  rows.forEach(function(r){
-    var o=r[1][j],c=r[2][j],d=o?(c-o)/o*100:0;
-    h+='<div class="yr"><span class="yr-l">'+r[0]+'</span><span class="yr-v">'+(r[3]?fmtK(o):o.toLocaleString())+' → '+(r[3]?fmtK(c):c.toLocaleString())+'</span>'
-      +'<span class="yr-d '+(d>=0?'up':'dn')+'">'+(d>=0?'+':'')+d.toFixed(0)+'%</span></div>';
+  var y=row25(SEL.wk);
+  set('yoy-hd','vs same week, 2025');
+  if(y){
+    var rows=[['GAH visits',y[F.gV],r[F.gV],1],['Get Started clicks',y[F.s1],r[F.s1],0],['Completed sign-ups',y[F.s6],r[F.s6],0]];
+    var h='';
+    rows.forEach(function(q){
+      var dd=q[1]?(q[2]-q[1])/q[1]*100:0;
+      h+='<div class="yr"><span class="yr-l">'+q[0]+'</span><span class="yr-v">'+(q[3]?fmtK(q[1]):num(q[1]))+' → '+(q[3]?fmtK(q[2]):num(q[2]))+'</span>'
+        +'<span class="yr-d '+(dd>=0?'up':'dn')+'">'+sgn(dd)+'%</span></div>';
+    });
+    html('yoy-rows',h);
+    var s1d=y[F.s1]?(r[F.s1]-y[F.s1])/y[F.s1]*100:0, cd=y[F.s6]?(r[F.s6]-y[F.s6])/y[F.s6]*100:0, sp=s1d-cd;
+    set('yoy-note','Week '+SEL.wk+' against the same week in 2025. '
+      +(Math.abs(sp)<3?'Clicks and completions are moving in step, so conversion is roughly where it was a year ago.'
+        :sp>0?'Clicks are outpacing completions by '+sp.toFixed(0)+' points, meaning the funnel converts worse than it did a year ago.'
+             :'Completions are outpacing clicks by '+Math.abs(sp).toFixed(0)+' points, meaning the funnel converts better than it did a year ago.'));
+  }else{
+    html('yoy-rows','<div class="fn-brr"><span>No 2025 data for this week</span></div>');
+    set('yoy-note','The workbook carries 2025 weekly rows for Wks '+W25[0][F.wk]+'–'+W25[W25.length-1][F.wk]+' only, so year-over-year is available for those weeks.');
+  }
+  set('b-utm',fmtK(r[F.gU]));
+  set('uu-now',fmtK(r[F.uUTM])+' · '+pctOf(r[F.uUTM],r[F.uV])+' of usga.org');
+
+  /* YTD totals through the selected week */
+  var ytd=upTo(SEL.wk);
+  var T=function(f){return sumRows(ytd,f);};
+  set('fy-label','Year to date · Wks 1–'+SEL.wk);
+  set('fy-usga',fmtK(T(F.uV)));
+  set('fy-gah',fmtK(T(F.gV)));set('fy-gah-pct',pctOf(T(F.gV),T(F.uV))+' of usga.org');
+  set('fy-utm',fmtK(T(F.gU)));set('fy-utm-pct',pctOf(T(F.gU),T(F.gV))+' of GAH');
+  set('fy-s6',num(T(F.s6)));set('fy-of','of '+num(T(F.s1))+' who started');
+}
+
+function renderNarratives(){
+  var r=rowOf(SEL.wk),cb=cmpBasis(),c=cb.r,B=baselines(SEL.wk),Fn=funnelCalc();
+  var e1=r[F.s1]?r[F.s2]/r[F.s1]*100:0, e1p=c&&c[F.s1]?c[F.s2]/c[F.s1]*100:null;
+  set('wow-tag',cb.short.replace('vs ','Vs ').replace(/^./,function(m){return m.toUpperCase();}));
+  if(e1p!=null){
+    var dd=e1-e1p;
+    set('wow-h','First-step completion '+(Math.abs(dd)<0.3?'held steady':(dd>0?'improved':'softened'))+' '+cb.short);
+    set('wow-b',num(r[F.s1])+' people clicked Get Started and '+e1.toFixed(1)+'% went on to become a member, '+sgn(dd,1)+' points against '+cb.label+' ('+e1p.toFixed(1)+'%). '
+      +'Completed sign-ups were '+num(r[F.s6])+'.');
+  }else{set('wow-h','No comparison available');set('wow-b','Pick a different comparison basis to populate this card.');}
+
+  /* month over month on entry rate */
+  var mm=monthly26(SEL.wk),cm=r[F.mo];
+  var cur=null,prv=null;
+  mm.forEach(function(x){if(x.mo===cm)cur=x;if(x.mo===cm-1)prv=x;});
+  if(cur&&prv&&cur.s1&&prv.s1){
+    var ce=cur.s6/cur.s1*100, pe=prv.s6/prv.s1*100, d=ce-pe;
+    set('mom-tag',MONTHS[cm-1]+' vs '+MONTHS[cm-2]);
+    set('mom-h','End-to-end conversion '+(Math.abs(d)<0.5?'held steady':(d>0?'improved':'softened'))+' month over month');
+    /* rates compare fairly across a partial month; totals do not, so only rates are compared */
+    set('mom-b',MONTHS[cm-1]+' is converting at '+ce.toFixed(1)+'% across '+cur.wks+' week'+(cur.wks>1?'s':'')+' so far, against '+MONTHS[cm-2]+'’s '+pe.toFixed(1)+'% over '+prv.wks+' weeks — '+(Math.abs(d)<0.5?'essentially flat':sgn(d,1)+' points')+'. '
+      +(cur.wks<4?'Rates compare fairly here, but '+MONTHS[cm-1]+'’s totals will keep climbing as the month fills in.'
+                 :MONTHS[cm-1]+' has produced '+num(cur.s6)+' sign-ups from '+fmtK(cur.gV)+' visits.'));
+  }else{
+    set('mom-tag','Month over month');
+    set('mom-h','Not enough of the month recorded yet');
+    set('mom-b','A month-over-month read needs at least one completed prior month in the selected year.');
+  }
+
+  var fD=e1-B.base[0];
+  set('fy-tag','Year to date');
+  set('fy-h','First-step rate running '+(Math.abs(fD)<0.5?'level with':(fD>=0?'above':'below'))+' the year-to-date average');
+  var ranked=Fn.filter(function(o){return o.gain>1;}).sort(function(a,b){return b.gain-a.gain;});
+  set('fy-b','The YTD average into Become a Member is '+B.base[0].toFixed(1)+'% and this week is '+e1.toFixed(1)+'%. End-to-end, the year averages '+B.e2e.toFixed(1)+'%. '
+    +(ranked.length?'The largest single gap this week is '+ranked[0].n+', worth about '+Math.round(ranked[0].gain).toLocaleString()+' sign-ups a week if it returned to average.'
+      :'No step is materially below its year-to-date average this week.'));
+}
+
+function genExec(){
+  var Fn=funnelCalc(),r=rowOf(SEL.wk),y=row25(SEL.wk),br=bridgeCalc(),cards=[];
+  if(y&&y[F.gV]&&y[F.s6]){
+    var gY=(r[F.gV]-y[F.gV])/y[F.gV]*100, cY=(r[F.s6]-y[F.s6])/y[F.s6]*100;
+    cards.push({h:(gY>0&&cY<0)?'Traffic is growing while sign-ups shrink':(Math.abs(gY-cY)>10?'Traffic and sign-ups are growing at different rates':'Traffic and sign-ups are moving together'),
+      m:sgn(gY)+'% visits / '+sgn(cY)+'% sign-ups',c:cY<0?'neg':'pos',
+      d:'Against the same week in 2025, GAH visits are '+(gY>=0?'up ':'down ')+Math.abs(gY).toFixed(0)+'% and completed sign-ups '+(cY>=0?'up ':'down ')+Math.abs(cY).toFixed(0)+'%. '
+        +(gY-cY>10?'Volume is growing faster than outcomes, which points at the funnel rather than demand.':cY<0?'Demand is not the constraint — the funnel is.':'Both are moving in the same direction.')});
+  }
+  if(br){
+    var parts=[['traffic volume',br.vol],['the entry rate',br.ent],['funnel completion',br.fun]];
+    var top=parts.slice().sort(function(a,b){return Math.abs(b[1])-Math.abs(a[1]);})[0];
+    var net=br.end-br.start;
+    cards.push({h:'What moved sign-ups: '+top[0],m:sgn(Math.round(top[1]))+' sign-ups',c:top[1]>=0?'pos':'neg',
+      d:'Sign-ups went '+num(br.start)+' → '+num(br.end)+' ('+sgn(Math.round(net))+') against '+cmpBasis().label+'. Splitting that: traffic '+sgn(Math.round(br.vol))+', entry rate '+sgn(Math.round(br.ent))+', funnel completion '+sgn(Math.round(br.fun))+'.'});
+  }
+  var ranked=Fn.filter(function(o){return o.gain>1;}).sort(function(a,b){return b.gain-a.gain;});
+  ranked.slice(0,3-cards.length).forEach(function(o){
+    var idx=Fn.indexOf(o);
+    cards.push({h:'Biggest leak: '+Fn[idx-1].n+' → '+o.n,m:'+'+Math.round(o.gain).toLocaleString()+' sign-ups/wk',c:'',
+      d:'This step converts at '+o.rate.toFixed(1)+'% against a year-to-date average of '+o.base.toFixed(1)+'% — a gap of '+Math.abs(o.gap).toFixed(1)+' points. Closing it alone is worth about '+Math.round(o.gain).toLocaleString()+' more completed sign-ups each week.'});
   });
-  var e=document.getElementById('yoy-rows');if(e)e.innerHTML=h;
-  set('uu-now',fmtK(UU[i])+' · '+pct(UU[i],WC.vis)+' of usga.org');
-  var s1d=(YOY.s126[j]-YOY.s125[j])/YOY.s125[j]*100;
-  var cd=(YOY.s626[j]-YOY.s625[j])/YOY.s625[j]*100;
-  set('yoy-note','Week '+YOY.wks[j]+' vs the same week in 2025. Get Started clicks are '+(s1d>=0?'running '+s1d.toFixed(0)+'% ahead':'running '+Math.abs(s1d).toFixed(0)+'% behind')
-    +' of last year while completions are '+(cd>=0?cd.toFixed(0)+'% ahead':Math.abs(cd).toFixed(0)+'% behind')+' — the gap between those two is the funnel problem.');
-}
-
-/* Page A vs Page B chart */
-var lpchart;
-function buildLPChart(){
-  var el=document.getElementById('lp-chart');if(!el||typeof Chart==='undefined')return;
-  var n=LP.a.length;
-  var cfg={type:'line',data:{labels:Array.from({length:n},function(_,i){return'Wk'+(i+MSTART);}),datasets:[
-    {label:'Page A',data:LP.a,borderColor:'#BF0D3E',backgroundColor:'transparent',borderWidth:1.8,fill:false,tension:.3,pointRadius:0},
-    {label:'Page B',data:LP.b,borderColor:'#1a7abf',backgroundColor:'transparent',borderWidth:1.8,fill:false,tension:.3,pointRadius:0}
-  ]},options:{responsive:true,maintainAspectRatio:false,animation:false,
-    plugins:{legend:{display:true,position:'bottom',labels:{boxWidth:10,boxHeight:2,font:{size:9},color:'#6B7280',padding:8}},
-      tooltip:{mode:'index',intersect:false,backgroundColor:'rgba(0,15,45,0.93)',titleColor:'rgba(255,255,255,0.5)',bodyColor:'#fff',padding:10,
-        callbacks:{label:function(c){return' '+c.dataset.label+': '+fmtY(c.parsed.y);}}}},
-    scales:{x:{grid:{display:false},border:{display:false},ticks:{color:'#9CA3AF',font:{size:9},maxTicksLimit:8}},
-      y:{grid:{color:'rgba(0,0,0,0.04)',lineWidth:.5},border:{display:false},ticks:{color:'#9CA3AF',font:{size:9},maxTicksLimit:4,callback:fmtY}}}
-  }};
-  if(lpchart)lpchart.destroy();lpchart=new Chart(el,cfg);
-}
-
-/* Traffic chart */
-var tchart;
-function fmtY(v){return v>=1e6?(v/1e6).toFixed(1)+'M':v>=1e3?Math.round(v/1e3)+'k':v;}
-function buildChart(key){
-  var dd=MDATA[key],n=dd.usga.length;
-  var pr=dd.usga.map(function(_,i){return i===n-1?6:0;});
-  var cfg={type:'line',data:{labels:Array.from({length:n},function(_,i){return'Wk'+(i+MSTART);}),datasets:[
-    {label:'usga.org',data:dd.usga,borderColor:'#00285C',backgroundColor:'rgba(0,40,92,0.05)',borderWidth:2,fill:true,tension:.3,pointRadius:pr,pointBackgroundColor:'#BF0D3E',pointBorderColor:'#fff',pointBorderWidth:2},
-    {label:'getahandicap.usga.org',data:dd.gah,borderColor:'#1a7abf',backgroundColor:'transparent',borderWidth:1.5,fill:false,tension:.3,pointRadius:pr,pointBackgroundColor:'#f4a200',pointBorderColor:'#fff',pointBorderWidth:2},
-    {label:'GAH UTM',data:dd.utm,borderColor:'#6b8e23',backgroundColor:'transparent',borderWidth:1.5,fill:false,tension:.3,borderDash:[5,4],pointRadius:pr,pointBackgroundColor:'#6b8e23',pointBorderColor:'#fff',pointBorderWidth:1}
-  ]},options:{responsive:true,maintainAspectRatio:false,animation:false,
-    plugins:{legend:{display:false},tooltip:{mode:'index',intersect:false,backgroundColor:'rgba(0,15,45,0.93)',titleColor:'rgba(255,255,255,0.5)',bodyColor:'#fff',padding:12,callbacks:{label:function(c){return' '+c.dataset.label+': '+fmtY(c.parsed.y);}}}},
-    scales:{x:{grid:{display:false},border:{display:false},ticks:{color:'#9CA3AF',font:{size:11},maxTicksLimit:10}},y:{grid:{color:'rgba(0,0,0,0.04)',lineWidth:0.5},border:{display:false},ticks:{color:'#9CA3AF',font:{size:11},callback:fmtY}}}
-  }};
-  var el=document.getElementById('tc-chart');if(!el)return;
-  if(tchart)tchart.destroy();tchart=new Chart(el,cfg);
-}
-function sM(key,btn){document.querySelectorAll('.tog').forEach(function(b){b.classList.remove('on');});btn.classList.add('on');buildChart(key);}
-
-/* Conversion sparkline */
-function buildSpark(){
-  var svg=document.getElementById('cv-spark');if(!svg)return;
-  var n=CV.length,W=700,H=64,NS='http://www.w3.org/2000/svg';
-  var mn=Math.min.apply(null,CV),mx=Math.max.apply(null,CV),rng=mx-mn;
-  function tx(i){return((i/(n-1))*W).toFixed(1);}
-  function ty(v){return(H-6-((v-mn)/rng)*(H-14)).toFixed(1);}
-  var bl=document.createElementNS(NS,'line');
-  bl.setAttribute('x1','0');bl.setAttribute('y1',ty(27));bl.setAttribute('x2',W+'');bl.setAttribute('y2',ty(27));
-  bl.setAttribute('stroke','rgba(255,255,255,0.22)');bl.setAttribute('stroke-width','0.5');bl.setAttribute('stroke-dasharray','5 4');
-  svg.appendChild(bl);
-  var pts=CV.map(function(v,i){return tx(i)+','+ty(v);}).join(' ');
-  var poly=document.createElementNS(NS,'polyline');
-  poly.setAttribute('points',pts);poly.setAttribute('fill','none');
-  poly.setAttribute('stroke','rgba(255,255,255,0.85)');poly.setAttribute('stroke-width','1.5');
-  poly.setAttribute('stroke-linecap','round');poly.setAttribute('stroke-linejoin','round');
-  svg.appendChild(poly);
-  var labs={0:'28.1%',6:'23.6%',14:'30.7%'};labs[n-1]=CV[n-1].toFixed(1)+'%';
-  CV.forEach(function(v,i){
-    if(!labs[i])return;
-    var x=tx(i),y=ty(v);
-    var dot=document.createElementNS(NS,'circle');
-    dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.setAttribute('r',i===n-1?'5':'3');
-    dot.setAttribute('fill',i===n-1?'#ff8090':'rgba(255,255,255,0.75)');
-    svg.appendChild(dot);
-    var txt=document.createElementNS(NS,'text');
-    txt.setAttribute('x',x);
-    txt.setAttribute('y',parseFloat(y)>H/2?String(parseFloat(y)-8):String(parseFloat(y)+12));
-    txt.setAttribute('text-anchor',i===n-1?'end':'middle');
-    txt.setAttribute('font-size','9');txt.setAttribute('fill',i===n-1?'#ff8090':'rgba(255,255,255,0.65)');
-    txt.setAttribute('font-family','-apple-system,BlinkMacSystemFont,sans-serif');
-    txt.textContent=labs[i];svg.appendChild(txt);
+  while(cards.length<3)cards.push({h:'Funnel at or above average',m:(Fn[0].cur?(Fn[5].cur/Fn[0].cur*100).toFixed(1):'—')+'% end-to-end',c:'pos',d:'No step is materially below its year-to-date average this week.'});
+  var h='';
+  cards.slice(0,3).forEach(function(c,i){
+    h+='<div class="exc"><div class="exc-n">'+(i+1)+'</div><div class="exc-b"><div class="exc-h">'+c.h+'</div><div class="exc-m '+c.c+'">'+c.m+'</div><div class="exc-d">'+c.d+'</div></div></div>';
   });
+  html('ex-cards',h);
 }
 
-genInsight();genEfficiency();genExtras();buildSpark();
-if(typeof Chart!=='undefined'){buildChart('v');buildLPChart();}
+/* ---------- controls ---------- */
+function fnTogs(){
+  var opts=[{k:'e2e',l:'End-to-end'}];
+  for(var i=1;i<SPINE.length;i++)opts.push({k:String(i),l:i+'→'+(i+1)});
+  html('fn-tog',opts.map(function(o){
+    return'<button class="ftog'+(o.k===SEL.step?' on':'')+'" onclick="setStep(\''+o.k+'\',this)">'+o.l+'</button>';
+  }).join(''));
+}
+function wkOpts(){
+  html('sel-wk',W26.map(function(r){
+    return'<option value="'+r[F.wk]+'"'+(r[F.wk]===SEL.wk?' selected':'')+'>Week '+r[F.wk]+' · '+r[F.lbl]+'</option>';
+  }).join(''));
+}
+function onlyOn(btn){
+  if(!btn)return;
+  var sibs=btn.parentNode.querySelectorAll('.tog');
+  for(var i=0;i<sibs.length;i++)sibs[i].classList.remove('on');
+  btn.classList.add('on');
+}
+function setWk(v){SEL.wk=+v;drawAll();}
+function setCmp(v){SEL.cmp=v;drawAll();}
+function setMetric(m,b){SEL.metric=m;onlyOn(b);buildTraffic();}
+function setGran(g,b){SEL.gran=g;onlyOn(b);
+  var rr=document.getElementById('rng-row');if(rr)rr.style.opacity=g==='m'?'.4':'1';
+  buildTraffic();}
+function setRange(n,b){SEL.range=n;onlyOn(b);buildTraffic();buildFunnelChart();buildScatter();buildLP();}
+function setStep(k,b){SEL.step=k;
+  var t=document.querySelectorAll('#fn-tog .ftog');for(var i=0;i<t.length;i++)t[i].classList.remove('on');
+  if(b)b.classList.add('on');
+  buildFunnelChart();}
+function setScat(k,b){SEL.scat=k;
+  var t=document.querySelectorAll('#sc-tog .ftog');for(var i=0;i<t.length;i++)t[i].classList.remove('on');
+  if(b)b.classList.add('on');
+  buildScatter();}
+function scTogs(){
+  html('sc-tog',[['entry','Get Started rate'],['e2e','End-to-end']].map(function(o){
+    return'<button class="ftog'+(o[0]===SEL.scat?' on':'')+'" onclick="setScat(\''+o[0]+'\',this)">'+o[1]+'</button>';
+  }).join(''));
+}
+
+function drawAll(){
+  renderHero();genExec();renderFunnel();
+  var br=renderBridge();
+  renderPanels();renderNarratives();fnTogs();scTogs();
+  if(typeof Chart!=='undefined'){
+    buildTraffic();buildFunnelChart();buildBridge(br);buildScatter();buildSeasonality();buildLP();
+  }
+}
+SEL.wk=LAST();
+wkOpts();
+drawAll();
+
 </script>
 </body>
 </html>
