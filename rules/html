@@ -368,4 +368,4 @@ $('pf').innerHTML='<option value="all">All platforms</option>'+[...new Set(D.soc
 ['s','e','pf','cp'].forEach(i=>$(i).onchange=()=>{document.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));draw()});
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{let q=c.dataset.q;$('s').value=q==='ytd'?'2026-01':q==='nov'?'2026-11':q==='12'?'2025-12':'2015-12';$('e').value='2026-11';draw();document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c))});
 setup();
-(function(){let f=$('fbar'),tick=0;const chk=()=>{tick=0;let r=f.getBoundingClientRect();f.classList.toggle('stuck',window.scrollY>200&&r.top<=12)};window.addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(chk)}},{passive:true});chk()})();</script></body></html>
+(function(){let f=$('fbar'),tick=0;const chk=()=>{tick=0;let r=f.getBoundingClientRect();f.classList.toggle('stuck',window.scrollY>200&&r.top<=12)};window.addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(chk)}},{passive:true});chk()})();</script></body></html>.
